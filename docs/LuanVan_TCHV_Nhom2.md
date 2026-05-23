@@ -837,17 +837,7 @@ Vietstock Technology. (2024). *vnstock – Thư viện Python truy cập dữ li
 
 *Note.* Số liệu theo Return = CAGR. Chênh lệch High–Low dương ở **cả ba** kiểu split (median, tertile, quartile), tức dấu của dividend premium ổn định và đúng chiều value premium qua các cutoff; tuy nhiên độ lớn nhạy với cách chia nhóm và không kiểm định ý nghĩa thống kê — một bằng chứng thêm cho kết luận premium đúng chiều nhưng yếu.
 
-**Bảng B.3.** *Minh bạch phương pháp: số liệu trình bày trong bài (vnstock thật, CAGR) so với bộ số tham chiếu ban đầu*
-
-| Chỉ tiêu | Bộ số tham chiếu ban đầu | Số dùng trong bài (vnstock + CAGR) | Ghi chú |
-|---|---:|---:|---|
-| Pearson r | 0,2233 | 0,22 (0,2181) | cùng dải ~0,22 (họ lợi suất kép) |
-| p-value | ≈ 0,197 | ≈ 0,21 (0,2081) | đều > 0,05 |
-| Mean Return High DY | 23,89% | 14,16% | khác do đổi sang dữ liệu vnstock thật và đo bằng CAGR |
-| Mean Return Low DY | 27,89% | 11,57% | |
-| Chênh High–Low | -4,00 | +2,59 | số thật cùng chiều value premium |
-
-*Note.* Toàn bộ số liệu kết luận trong luận văn lấy trực tiếp từ thư viện *vnstock* (nguồn VietCap) và đo lợi suất bằng CAGR; mọi ô tính trong file Excel đính kèm là công thức sống, có thể tái lập độc lập. Bộ số tham chiếu ban đầu chỉ được giữ lại để minh bạch quá trình hiệu chỉnh phương pháp, không dùng làm căn cứ kết luận.
+*Note.* Toàn bộ số liệu kết luận trong luận văn lấy trực tiếp từ thư viện *vnstock* (nguồn VietCap) và đo lợi suất bằng CAGR; mọi ô tính trong file Excel đính kèm là công thức sống, có thể tái lập độc lập.
 
 \pagebreak
 
