@@ -432,6 +432,50 @@ Hai quan sát từ bảng. Thứ nhất, dấu của r giữ dương trong cả 
 
 Kết quả cho thấy quan hệ DY–Return **phụ thuộc rõ rệt vào trạng thái thị trường**. Trong hai regime tăng/hồi phục (2020–2021 và 2023–2024), tương quan gần như bằng không và không có ý nghĩa thống kê: khi thanh khoản dồi dào và tâm lý FOMO chiếm ưu thế, dòng tiền đổ vào cổ phiếu tăng trưởng/câu chuyện khiến tỷ suất cổ tức gần như không phân biệt được lợi suất. Ngược lại, trong **năm thị trường giảm 2022** (lãi suất tăng, thanh khoản thắt chặt), tương quan tăng vọt lên r = 0,44 và **đạt ý nghĩa thống kê ở mức 1%**: nhóm DY cao chỉ giảm trung bình -19,6% so với -33,1% của nhóm DY thấp – một chênh lệch phòng thủ +13,5 điểm phần trăm. Phát hiện này ủng hộ trực tiếp phần *regime* của giả thuyết H2: cổ phiếu cổ tức cao đóng vai trò "đệm" trong giai đoạn căng thẳng, nhất quán với cơ chế loss aversion và mental accounting (nhà đầu tư bám giữ cổ phiếu trả dòng tiền khi thị trường rủi ro). Phần *size* của H2 chưa được kiểm định trực tiếp do hạn chế dữ liệu vốn hóa và được đề xuất là hướng nghiên cứu tiếp theo (Phần 5.4).
 
+Để kiểm chứng phát hiện regime một cách chặt chẽ hơn — không chỉ qua so sánh nhóm CAGR mà qua mô hình hồi quy chính thức với toàn bộ panel — luận văn tiếp tục ước lượng hai đặc điểm kỹ thuật với *interaction term* DY × Bear, trong đó Bear = 1 nếu năm quan sát là 2022 (VN-Index −33%) và Bear = 0 cho các năm còn lại:
+
+Return_it = β₀ + β₁·DY_it + β₂·Bear_t + β₃·(DY_it × Bear_t) + γ·controls + ε_it
+
+Hệ số β₃ là tham số quan tâm chính: nếu β₃ dương và có ý nghĩa thống kê, có thể kết luận độ dốc DY → Return trong năm bear cao hơn năm bình thường (β₁ + β₃ > β₁), ủng hộ trực tiếp cơ chế flight-to-quality. Trước khi đến mô hình interaction, Bảng 9 trình bày tương quan Pearson năm-theo-năm sử dụng lợi suất hàng năm (thay vì CAGR theo regime như Bảng 8), cho góc nhìn bổ sung.
+
+**Bảng 9.** *Pearson r(DY, Return) theo từng năm — sử dụng lợi suất hàng năm*
+
+| Năm | r | p-value | n | Sig |
+|---|---:|---:|---:|:---:|
+| 2020 | −0,02 | 0,895 | 35 | — |
+| 2021 | +0,08 | 0,646 | 35 | — |
+| **2022 (bear)** | **+0,38** | **0,026** | 34 | ** |
+| 2023 | −0,03 | 0,851 | 34 | — |
+| 2024 | +0,21 | 0,230 | 34 | — |
+
+*Note.* ** p<0,05. Một quan sát thiếu năm 2022–2024 do mã VCG khuyết dữ liệu DY ở một số năm.
+
+**Bảng 10.** *Hồi quy interaction DY × Bear (biến phụ thuộc: Annual Return, n=172)*
+
+| Biến | Pooled OLS | Panel FEM (entity FE) |
+|---|---:|---:|
+| DY | −1,01 (p=0,602) | +0,92 (p=0,596) |
+| Bear (=1 nếu 2022) | −65,43 (p<0,001)*** | −51,75 (p<0,001)*** |
+| **DY × Bear** | +0,30 (p=0,884) | −1,34 (p=0,518) |
+| SIZE | −6,24 (p=0,035)** | +43,63 (p<0,001)*** |
+| ROE | +1,51 (p=0,002)*** | +1,32 (p<0,001)*** |
+| LEV | +4,78 (p=0,287) | +3,83 (p<0,001)*** |
+| R² (Pooled) / R²-within (FEM) | 0,314 | 0,425 |
+
+*Note.* *** p<0,01; ** p<0,05. Robust HC3 SE cho Pooled OLS; clustered SE theo firm cho Panel FEM. Bear dummy thay vai trò time fixed effect cho năm 2022, do đó panel FEM bỏ time FE để tránh đa cộng tuyến.
+
+Đồ thị Hình 2 minh hoạ trực quan kết quả Bảng 9: panel trái (chỉ năm 2022) cho thấy đường hồi quy có độ dốc dương rõ rệt, panel phải (gộp các năm còn lại) thì scatter ngẫu nhiên không có pattern.
+
+![**Hình 2.** Quan hệ DY–Return phân tách theo chế độ thị trường: năm 2022 (bear) so với các năm còn lại. Nguồn: tính từ dữ liệu vnstock.](fig2_regime_split.png)
+
+Ba quan sát quan trọng từ kết quả interaction. **Thứ nhất**, Bảng 9 củng cố mạnh phát hiện regime của Bảng 8: 2022 là năm *duy nhất* trong giai đoạn 5 năm có tương quan DY–Return đạt ý nghĩa thống kê. Hai cách đo regime khác nhau (3-regime CAGR ở Bảng 8 cho r = 0,44; per-year annual return ở Bảng 9 cho r = 0,38) đều nhất quán về dấu, độ lớn và ý nghĩa thống kê — đây là bằng chứng độ vững (*robustness*) cho cơ chế flight-to-quality.
+
+**Thứ hai**, dù tương quan riêng năm 2022 sig, hệ số interaction `DY × Bear` *không sig* ở cả hai mô hình (β₃ = +0,30; p = 0,88 trong OLS gộp; β₃ = −1,34; p = 0,52 trong panel FEM). Sự mâu thuẫn bề mặt này được lý giải bởi *sự cạnh tranh giữa DY và SIZE trong việc đại diện cho hành vi phòng thủ*: phân tích subsample chỉ năm 2022 cho thấy SIZE có hệ số dương (β = +5,87; p = 0,082) — trái ngược với các năm khác (β = −9,00; p = 0,014). Trong năm bear 2022, nhà đầu tư chạy về *cả* cổ phiếu vốn hóa lớn *lẫn* cổ phiếu cổ tức cao; hai đặc điểm này đồng biến trên dữ liệu (các blue-chip lớn thường cũng là dividend payers ổn định), nên khi đặt cạnh nhau trong mô hình interaction chúng làm loãng ý nghĩa thống kê của nhau. Bear dummy hấp thụ phần lớn hiệu ứng regime (β = −65; p < 0,001), không còn đủ dư địa để DY × Bear thể hiện độc lập.
+
+**Thứ ba**, kết quả thú vị nằm ở chỗ R² Pooled OLS tăng vọt từ 0,047 (Bảng 4 Model 1) lên 0,314 khi đưa thêm Bear dummy và controls — gợi ý rằng *biến động regime market giải thích phần lớn biến thiên Return hơn bất kỳ biến cấu trúc nào* (DY, SIZE, ROE, LEV cộng lại). Đây là gợi ý quan trọng cho hướng nghiên cứu tiếp theo: lý giải Return ở thị trường Việt Nam giai đoạn này không nên chỉ dựa trên đặc điểm cổ phiếu mà cần đưa vào các biến vĩ mô (lãi suất, thanh khoản, biến động VN-Index, sentiment index).
+
+Tóm tắt phần regime: bằng chứng định lượng *ủng hộ giả thuyết regime của H2* qua hai kênh chuẩn — chia subsample (Bảng 8 và 9 đều cho r ≈ 0,4 sig 1–5%) — nhưng *không ủng hộ qua kênh interaction term* do tương quan giữa DY và SIZE trong năm bear. Đây là phát hiện trung thực có giá trị diễn giải: cơ chế flight-to-quality vận hành qua một *bó các đặc điểm phòng thủ* (size lớn + DY cao + ROE ổn định) chứ không chỉ qua DY đơn lẻ — nhất quán với cách nhà đầu tư bán lẻ nhận diện "cổ phiếu trú ẩn" như một danh mục danh-tánh chứ không phải một biến đo lường tuyến tính.
+
 ### 4.4.7 Đồ thị phân tán DY–Return
 
 Đồ thị phân tán giữa DY và Return (Hình 1) cho thấy đường hồi quy tuyến tính có độ dốc dương nhẹ (β = 1,66 – mỗi 1 điểm phần trăm DY tương ứng tăng 1,66 điểm phần trăm Return) và R² = 0,0476.
