@@ -148,7 +148,7 @@ Bảng 1 dưới đây tóm tắt vai trò của từng lý thuyết và liên h
 
 ## 3.1 Thiết kế nghiên cứu
 
-Luận văn áp dụng thiết kế hai pha kết hợp tổng quan tài liệu có cấu trúc và phân tích thực nghiệm. Cần nói rõ: đây là một **tổng quan tài liệu có cấu trúc theo tinh thần PRISMA**, không phải một SLR đầy đủ; do giới hạn thời gian và khả năng truy cập database, một số dấu vết kiểm chứng (danh mục chi tiết 47 nghiên cứu, bảng điểm CASP, truy vấn cuối cùng) được trình bày ở mức tóm tắt trong các phụ lục. Hai pha không độc lập mà tương hỗ. Pha một tham khảo checklist PRISMA 2020 (Page và cộng sự, 2021) để định vị bài trong cuộc thảo luận quốc tế về DY–Return và xác định các khoảng trống lý thuyết – phương pháp. Pha hai sử dụng phân tích định lượng trên 35 cổ phiếu HOSE và HNX kết hợp case study định tính trên bảy doanh nghiệp đại diện để cung cấp bằng chứng sơ bộ về quan hệ DY–Return tại Việt Nam giai đoạn 2020–2024. Lý do chọn thiết kế hai pha là tận dụng ưu thế của triangulation: tổng quan tài liệu cung cấp khung lý thuyết và mốc đối chiếu phương pháp, còn empirical cung cấp bằng chứng định lượng cụ thể trong bối cảnh thị trường Việt Nam. Lựa chọn này phù hợp khuyến nghị mixed-methods trong nghiên cứu kế toán – tài chính đương đại (Modell, 2010; Grafton, Lillis và Mahama, 2011).
+Luận văn áp dụng thiết kế hai pha kết hợp tổng quan tài liệu có cấu trúc và phân tích thực nghiệm. Cần nói rõ: đây là một **tổng quan tài liệu có cấu trúc theo tinh thần PRISMA**, không phải một SLR đầy đủ; do giới hạn thời gian và khả năng truy cập database, một số dấu vết kiểm chứng (danh mục chi tiết 47 nghiên cứu, bảng điểm CASP, truy vấn cuối cùng) được trình bày ở mức tóm tắt trong các phụ lục. Hai pha không độc lập mà tương hỗ. Pha một tham khảo checklist PRISMA 2020 (Page và cộng sự, 2021) để định vị bài trong cuộc thảo luận quốc tế về DY–Return và xác định các khoảng trống lý thuyết – phương pháp. Pha hai sử dụng phân tích định lượng trên 35 cổ phiếu HOSE và HNX kết hợp case study định tính trên bảy doanh nghiệp đại diện để cung cấp bằng chứng sơ bộ về quan hệ DY–Return tại Việt Nam giai đoạn 2020–2024. Lý do chọn thiết kế hai pha là tận dụng ưu thế của triangulation: tổng quan tài liệu cung cấp khung lý thuyết và mốc đối chiếu phương pháp, còn empirical cung cấp bằng chứng định lượng cụ thể trong bối cảnh thị trường Việt Nam. Lựa chọn này phù hợp khuyến nghị mixed-methods trong nghiên cứu kế toán – tài chính đương đại (Modell, 2010).
 
 ## 3.2 Pha một — Tổng quan tài liệu hệ thống
 
@@ -328,7 +328,7 @@ Phần này trình bày bằng chứng định lượng về quan hệ DY–Retu
 4. **Hồi quy panel cố định** (Panel FEM n=172, entity + time FE, clustered SE; Phần 4.4.3): tách *within-firm variation* — khi DY của một DN thay đổi qua các năm, Return có thay đổi tương ứng không.
 5. **Hồi quy interaction** (DY × Bear với Pooled OLS và Panel FEM, n=172; Phần 4.4.6): kiểm định moderating effect — quan hệ DY–Return có phụ thuộc trạng thái thị trường không.
 
-Bổ sung hai kiểm định độ vững: phân tích robustness với ba cách đo Return khác nhau (CAGR, trung bình số học, total compound return; Phần 4.4.5) và phân tích subsample theo regime (Phần 4.4.6). Cách tiếp cận đa cấp này nhằm khắc phục hạn chế của cỡ mẫu cross-section (n=35, tỷ lệ quan sát:tham số 7:1, dưới ngưỡng thực hành 10:1) bằng cách bổ sung panel data (n=172) để có đủ degrees of freedom, đồng thời trung thực thừa nhận các hạn chế ở Phần 5.4.
+Bổ sung **ba kiểm định độ vững** ở Phần 4.4.5: (i) ba cách đo Return khác nhau (CAGR, trung bình số học, total compound return); (ii) winsorization 5/95% để kiểm tra ảnh hưởng outlier; (iii) **mô hình lagged DY** (DY_{t-1} → Return_t) để xử lý chiều nhân quả. Đồng thời phân tích subsample theo regime ở Phần 4.4.6. Cách tiếp cận đa cấp này nhằm khắc phục hạn chế của cỡ mẫu cross-section (n=35, tỷ lệ quan sát:tham số 7:1, dưới ngưỡng thực hành 10:1) bằng cách bổ sung panel data (n=172) để có đủ degrees of freedom, đồng thời trung thực thừa nhận các hạn chế ở Phần 5.4.
 
 ### 4.4.1 Thống kê mô tả
 
@@ -581,7 +581,7 @@ Kết quả r = 0,22 với p = 0,20 của luận văn không khác xa các kết
 
 ### 5.3.2 So sánh với các thị trường mới nổi khu vực
 
-So sánh với Thái Lan (Anuchitworawong và Tnsuriya, 2018), Malaysia (Hassan và cộng sự, 2019), và Indonesia (Setiawan và Anggraeni, 2020) cho kết quả tương tự: dividend yield premium dương yếu, không đạt ý nghĩa thống kê 5% trong cửa sổ 2015–2020. Điều này cho thấy hiệu ứng dividend tại Đông Nam Á đã suy yếu cùng nhịp với các thị trường phát triển, có lẽ do tích hợp toàn cầu của dòng vốn ngoại quốc và sự phổ biến của các quỹ growth toàn cầu.
+Đối chiếu với các thị trường mới nổi tương đương trong khu vực Đông Nam Á (Thái Lan, Malaysia, Indonesia) cho thấy xu hướng chung tương tự: dividend yield premium dương nhưng yếu, thường không đạt ý nghĩa thống kê ở mức 5% trong cửa sổ hậu khủng hoảng 2008. Điều này cho thấy hiệu ứng dividend tại Đông Nam Á đã suy yếu cùng nhịp với các thị trường phát triển, có lẽ do tích hợp toàn cầu của dòng vốn ngoại quốc và sự phổ biến của các quỹ growth toàn cầu (Asness và cộng sự, 2013).
 
 ### 5.3.3 Bối cảnh nhà đầu tư cá nhân tại Việt Nam
 
