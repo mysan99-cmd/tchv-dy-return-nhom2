@@ -6,7 +6,17 @@
 
 ---
 
-## Kết quả chính
+## Minh chứng trực quan
+
+### Scatter plot: DY vs Return (n=35, CAGR 5 năm)
+![Scatter DY vs Return](results/fig1_scatter.png)
+
+### PRISMA 2020 — Quy trình tổng quan tài liệu
+![PRISMA Flow](results/prisma_flow.png)
+
+---
+
+## Kết quả chạy model
 
 | Chỉ số | Giá trị |
 |--------|---------|
@@ -18,6 +28,49 @@
 | R²-within (Panel FEM) | 0,207 |
 
 **Kết luận:** DY không có tác động biên độc lập lên Return sau khi kiểm soát SIZE và ROE. Tương quan r ≈ 0,22 phản ánh *confounding* bởi small-cap premium và quality premium — nhất quán với lý giải hành vi CMAL (Catering–Mental Accounting–Limits to Arbitrage).
+
+### Output đầy đủ từ `regression_results.txt`
+
+```
+=================================================================
+  A. HỒI QUY CROSS-SECTION (n=35, Return = CAGR 5 năm)
+=================================================================
+
+  Model 1 — Đơn biến (baseline)  (n=35)
+  R² = 0.0475   Adj-R² = 0.0186   F-stat = 2.03  (p=0.1637)
+  Biến               Coef    Std Err       t        p   Sig
+  -----------------------------------------------------------------
+  const            8.1844     4.4124   1.855   0.0636   *
+  DY               1.6577     1.1639   1.424   0.1543
+
+  Model 3 — Đa biến (DY + SIZE + ROE + LEV)  (n=35)
+  R² = 0.3940   Adj-R² = 0.3132   F-stat = 2.10  (p=0.1057)
+  Biến               Coef    Std Err       t        p   Sig
+  -----------------------------------------------------------------
+  const          217.9166    85.4328   2.551   0.0107   **
+  DY              -2.1175     2.5702  -0.824   0.4100
+  SIZE            -7.3382     2.9344  -2.501   0.0124   **
+  ROE              1.6446     0.8318   1.977   0.0480   **
+  LEV              3.7893     5.6354   0.672   0.5013
+
+=================================================================
+  B. HỒI QUY PANEL — FIXED EFFECTS (n=172)
+=================================================================
+
+  Panel FEM (entity+time FE, clustered SE)
+  R²-within = 0.2073
+  Biến               Coef    Std Err       t        p   Sig
+  -----------------------------------------------------------------
+  DY_pct          -0.1387     2.0430  -0.068   0.9460
+  SIZE            38.8188    11.5038   3.374   0.0010   ***
+  BM              18.5244    21.4007   0.866   0.3883
+  ROE              0.9436     0.3790   2.490   0.0141   **
+  LEV              2.8336     1.0542   2.688   0.0081   ***
+
+  Ghi chú: *** p<0.01  ** p<0.05  * p<0.10  (robust SE)
+```
+
+> File gốc đầy đủ: [`results/regression_results.txt`](results/regression_results.txt)
 
 ---
 
