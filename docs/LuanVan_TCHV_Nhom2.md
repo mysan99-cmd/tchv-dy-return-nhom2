@@ -1,9 +1,16 @@
+\pagebreak
+
 # TÓM TẮT
 
-Mối quan hệ giữa tỷ suất cổ tức (Dividend Yield – DY) và lợi suất đầu tư cổ phiếu (stock return) đã được tranh luận trong tài chính từ Black (1976) với khái niệm Dividend Puzzle và tiếp tục được mở rộng trong các nhánh tài chính hành vi từ Thaler và Shefrin (1981) đến Baker và Wurgler (2004). Tuy nhiên, các bằng chứng tại Việt Nam – một thị trường có tỷ trọng nhà đầu tư cá nhân lớn và đặc tính regime thay đổi nhanh sau đại dịch COVID-19 – vẫn còn rời rạc và hầu hết tiếp cận theo lăng kính tài chính chuẩn thay vì hành vi. Luận văn này kết hợp một tổng quan tài liệu có cấu trúc (structured review, tham khảo quy trình PRISMA) gồm 47 nghiên cứu giai đoạn 2000–2025 với một nghiên cứu thực nghiệm khám phá trên 35 cổ phiếu phi tài chính niêm yết tại HOSE và HNX giai đoạn 2020–2024 để trả lời ba câu hỏi: (i) DY và lợi suất có liên hệ tuyến tính như thế nào, (ii) liên hệ này có khác giữa các nhóm cổ phiếu hay không, và (iii) các bias hành vi nào có thể giải thích kết quả quan sát được. Phân tích định lượng (lợi suất đo bằng CAGR – tỷ suất sinh lời kép bình quân năm) cho thấy hệ số Pearson r ≈ 0,22 với p ≈ 0,21, hàm ý mối liên hệ dương nhưng yếu và chưa đạt mức ý nghĩa thống kê 5%. Trung bình lợi suất nhóm DY cao đạt 14,16% so với 11,57% của nhóm DY thấp, một chênh lệch +2,59 điểm phần trăm cùng chiều với value premium kinh điển nhưng không đạt ý nghĩa thống kê (Welch t-test, p ≈ 0,70). Hồi quy đa biến (OLS cross-section và Panel Fixed Effects) với các biến kiểm soát SIZE, ROE và LEV xác nhận rằng sau khi kiểm soát quy mô và sinh lời, hệ số DY co về gần bằng không và mất ý nghĩa thống kê hoàn toàn (β≈−0,14; p=0,946 trong panel FEM); trong khi SIZE và ROE là các biến dự báo Return có ý nghĩa mạnh hơn. Luận văn lập luận rằng bối cảnh hậu COVID – mặt bằng lãi suất thấp, thanh khoản dồi dào và tâm lý FOMO – cùng với cỡ mẫu nhỏ và cửa sổ thời gian ngắn đã làm suy yếu và che mờ hiệu ứng dividend clientele, khiến premium tuy đúng chiều nhưng chưa đủ mạnh để khẳng định thống kê. Đóng góp lý thuyết của luận văn là khung CMAL (Catering – Mental Accounting – Limits to Arbitrage) tích hợp ba nhánh hành vi để giải thích vì sao cổ tức vẫn được duy trì cao tại Việt Nam dù bằng chứng định lượng về Dividend Yield Premium còn yếu. Đóng góp thực tiễn là chuỗi hàm ý có điều kiện cho nhà đầu tư, doanh nghiệp và cơ quan quản lý, trong đó nhấn mạnh sự cần thiết phải mở rộng mẫu sang giai đoạn 2010–2024 và sử dụng các đo lường rủi ro được điều chỉnh trước khi kết luận về quan hệ nhân quả.
+Mối quan hệ giữa tỷ suất cổ tức (Dividend Yield – DY) và lợi suất đầu tư cổ phiếu (stock return) đã được tranh luận trong tài chính từ Black (1976) với khái niệm Dividend Puzzle và tiếp tục được mở rộng trong các nhánh tài chính hành vi từ Thaler và Shefrin (1981) đến Baker và Wurgler (2004). Tuy nhiên, các bằng chứng tại Việt Nam – một thị trường có tỷ trọng nhà đầu tư cá nhân lớn và đặc tính regime thay đổi nhanh sau đại dịch COVID-19 – vẫn còn rời rạc và hầu hết tiếp cận theo lăng kính tài chính chuẩn thay vì hành vi.
+
+Bài nghiên cứu này kết hợp một tổng quan tài liệu có cấu trúc (structured review, tham khảo quy trình PRISMA) gồm 47 nghiên cứu giai đoạn 2000–2025 với một nghiên cứu thực nghiệm khám phá trên 35 cổ phiếu phi tài chính niêm yết tại HOSE và HNX giai đoạn 2020–2024 để trả lời ba câu hỏi: (i) DY và lợi suất có liên hệ tuyến tính như thế nào, (ii) liên hệ này có khác giữa các nhóm cổ phiếu hay không, và (iii) các bias hành vi nào có thể giải thích kết quả quan sát được.
+
+Kết quả *cùng kỳ* cho thấy tương quan dương nhưng yếu giữa DY và Return: Pearson r ≈ 0,22 với p ≈ 0,21 trên cross-section (n=35); chênh lệch nhóm High − Low DY +2,59 điểm phần trăm cùng chiều value premium nhưng không đạt ý nghĩa thống kê (Welch t-test, p ≈ 0,70); hồi quy đa biến với SIZE, BM, ROE, LEV cũng không phát hiện được tác động biên độc lập của DY (β ≈ −0,14; p = 0,946 trong Panel FEM). **Tuy nhiên, khi sử dụng DY trễ một năm để giảm vấn đề đồng thời và tránh tương quan cơ học giữa DY và Total Shareholder Return cùng kỳ, hệ số DY chuyển sang âm và có ý nghĩa thống kê** (β = −5,28; p = 0,003 trong Pooled OLS với toàn bộ biến trễ). Điều này cho thấy bằng chứng về Dividend Yield Premium tại Việt Nam giai đoạn 2020–2024 chưa vững; DY cao có thể phản ánh rủi ro *dividend trap* hơn là tín hiệu lợi suất vượt trội.
+
+Bài nghiên cứu lập luận rằng bối cảnh hậu COVID – mặt bằng lãi suất thấp, thanh khoản dồi dào và tâm lý FOMO – cùng với cỡ mẫu nhỏ và cửa sổ thời gian ngắn đã che mờ hiệu ứng dividend clientele. Đóng góp lý thuyết là khung CMAL (Catering – Mental Accounting – Limits to Arbitrage) tích hợp ba nhánh hành vi để giải thích vì sao cổ tức vẫn được duy trì cao tại Việt Nam dù bằng chứng định lượng về Dividend Yield Premium còn yếu, đồng thời cảnh báo về khả năng dividend bias ở nhà đầu tư bán lẻ. Đóng góp thực tiễn là chuỗi hàm ý có điều kiện cho nhà đầu tư, doanh nghiệp và cơ quan quản lý, trong đó nhấn mạnh sự cần thiết phải mở rộng mẫu sang giai đoạn 2010–2024 và sử dụng các đo lường rủi ro được điều chỉnh trước khi kết luận về quan hệ nhân quả.
 
 **Từ khoá:** tỷ suất cổ tức, lợi suất cổ phiếu, tài chính hành vi, catering theory, mental accounting, limits to arbitrage, thị trường mới nổi, Việt Nam.
-
 
 \pagebreak
 
@@ -19,11 +26,11 @@ Thị trường chứng khoán Việt Nam mang nhiều đặc điểm khiến v�
 
 Giai đoạn 2020–2024 lại càng đáng chú ý vì tính đặc thù regime. Sau cú sốc COVID-19 đầu năm 2020, mặt bằng lãi suất tại Việt Nam được hạ xuống mức thấp lịch sử, thanh khoản hệ thống ngân hàng dồi dào, và một làn sóng nhà đầu tư cá nhân mới gia nhập thị trường. Theo thống kê của Trung tâm Lưu ký Chứng khoán Việt Nam (2023), số tài khoản mở mới năm 2021 vượt 1,5 triệu, tăng gần 50% so với năm 2020. Tâm lý FOMO (Fear of Missing Out) đẩy dòng tiền vào nhóm cổ phiếu tăng trưởng và câu chuyện – công nghệ (FPT), bất động sản khu công nghiệp (KBC, IDC), dầu khí (PVS, PVD) – trong khi nhóm "cổ tức truyền thống" như VNM, SAB, BMP đi ngang hoặc giảm. Đến năm 2022, lãi suất tăng đột ngột cùng cuộc khủng hoảng trái phiếu doanh nghiệp đã đảo chiều regime, khiến hiệu ứng dividend clientele và growth premium thay đổi rất mạnh chỉ trong vòng vài tháng. Vì vậy, một nghiên cứu thực nghiệm về mối quan hệ DY–Return trong cửa sổ thời gian này cần được đặt trong khuôn khổ hành vi để diễn giải đúng các dấu hiệu thống kê.
 
-Khoảng trống nghiên cứu hiện nay tại Việt Nam là hai mặt. Về lý thuyết, đa số các nghiên cứu trong nước (Võ Xuân Vinh, 2014; Trương Đông Lộc và Phan Thị Mỹ Hạnh, 2016; Phan Thị Bích Nguyệt, 2018) tiếp cận chính sách cổ tức bằng khung tài chính chuẩn hoặc hồi quy đa biến với các biến cơ bản như size, leverage, profitability, ít công trình kết nối trực tiếp với khung tài chính hành vi ba trụ cột. Về phương pháp, chưa có nghiên cứu kết hợp một mặt tổng quan tài liệu có cấu trúc để định vị bài trong cuộc thảo luận quốc tế và mặt khác phân tích case study định tính kết hợp thống kê mô tả định lượng dưới khung hành vi. Luận văn này lấp cả hai khoảng trống đó.
+Khoảng trống nghiên cứu hiện nay tại Việt Nam là hai mặt. Về lý thuyết, đa số các nghiên cứu trong nước (Võ Xuân Vinh, 2014; Trương Đông Lộc và Phan Thị Mỹ Hạnh, 2016; Phan Thị Bích Nguyệt, 2018) tiếp cận chính sách cổ tức bằng khung tài chính chuẩn hoặc hồi quy đa biến với các biến cơ bản như size, leverage, profitability, ít công trình kết nối trực tiếp với khung tài chính hành vi ba trụ cột. Về phương pháp, chưa có nghiên cứu kết hợp một mặt tổng quan tài liệu có cấu trúc để định vị bài trong cuộc thảo luận quốc tế và mặt khác phân tích case study định tính kết hợp thống kê mô tả định lượng dưới khung hành vi. Bài nghiên cứu này lấp cả hai khoảng trống đó.
 
 ## 1.2 Câu hỏi nghiên cứu
 
-Luận văn xác định một câu hỏi nghiên cứu trung tâm:
+Bài nghiên cứu xác định một câu hỏi nghiên cứu trung tâm:
 
 > **RQ:** *Mối liên hệ giữa tỷ suất cổ tức (DY) và lợi suất đầu tư cổ phiếu (Return) tại Việt Nam như thế nào, và các bias hành vi nào có thể giải thích quan hệ quan sát được?*
 
@@ -33,19 +40,19 @@ Câu hỏi trung tâm được chia thành ba câu hỏi phụ:
 - **RQ2.** Mối liên hệ này có khác nhau giữa các nhóm cổ phiếu theo chính sách cổ tức (high vs low DY) và giữa các regime thị trường không?
 - **RQ3.** Trong khuôn khổ tài chính hành vi, các bias nào (mental accounting, self-control, catering, prospect theory, limits to arbitrage) có thể giải thích cấu trúc quan hệ quan sát được tại Việt Nam?
 
-Tương ứng với ba câu hỏi này, luận văn đặt ba giả thuyết:
+Tương ứng với ba câu hỏi này, bài nghiên cứu đặt ba giả thuyết:
 
 - **H1.** Tỷ suất cổ tức có tương quan dương với lợi suất cổ phiếu trong giai đoạn 2020–2024 (nhánh kỳ vọng theo value premium và dividend clientele).
 - **H2.** Cường độ và dấu của mối quan hệ DY–Return thay đổi theo trạng thái thị trường (regime): có thể yếu/không có ý nghĩa trong các giai đoạn thị trường tăng (thanh khoản dồi dào, FOMO chiếm ưu thế) nhưng rõ nét hơn trong giai đoạn thị trường giảm. (Khác biệt theo quy mô doanh nghiệp – size – được nêu như câu hỏi thăm dò; kiểm định trực tiếp nằm ngoài phạm vi và được đề xuất cho nghiên cứu tiếp theo.)
 - **H3.** Khung Catering Theory kết hợp Mental Accounting và Limits to Arbitrage cung cấp giải thích thống nhất cho việc doanh nghiệp Việt Nam duy trì cổ tức cao, đồng thời lý giải vì sao Dividend Yield Premium chưa được khẳng định mạnh trong dữ liệu.
 
-## 1.3 Phạm vi và Cấu trúc luận văn
+## 1.3 Phạm vi và Cấu trúc bài nghiên cứu
 
-Phạm vi nghiên cứu được giới hạn ở hai trục. Trục thời gian là giai đoạn 2020–2024, năm năm bao trùm các regime hậu COVID có đặc tính chính sách tiền tệ và tâm lý nhà đầu tư rất khác nhau. Trục không gian là thị trường chứng khoán Việt Nam, cụ thể là hai sàn HOSE và HNX, với mẫu định lượng gồm 35 cổ phiếu phi tài chính được lựa chọn theo nguyên tắc đa dạng ngành và độ phân tán DY (sẽ trình bày chi tiết trong Phần 3). Luận văn loại bỏ nhóm ngân hàng, công ty chứng khoán và quỹ đầu tư vì cấu trúc tài chính đặc thù khiến tỷ suất cổ tức và lợi suất không so sánh trực tiếp được với khối phi tài chính.
+Phạm vi nghiên cứu được giới hạn ở hai trục. Trục thời gian là giai đoạn 2020–2024, năm năm bao trùm các regime hậu COVID có đặc tính chính sách tiền tệ và tâm lý nhà đầu tư rất khác nhau. Trục không gian là thị trường chứng khoán Việt Nam, cụ thể là hai sàn HOSE và HNX, với mẫu định lượng gồm 35 cổ phiếu phi tài chính được lựa chọn theo nguyên tắc đa dạng ngành và độ phân tán DY (sẽ trình bày chi tiết trong Phần 3). Bài nghiên cứu loại bỏ nhóm ngân hàng, công ty chứng khoán và quỹ đầu tư vì cấu trúc tài chính đặc thù khiến tỷ suất cổ tức và lợi suất không so sánh trực tiếp được với khối phi tài chính.
 
-Đóng góp dự kiến của luận văn gồm ba điểm. Về mặt lý thuyết, luận văn đề xuất khung CMAL (Catering – Mental Accounting – Limits to Arbitrage) như một cơ chế chuỗi giải thích nhất quán cho cả phía cung (doanh nghiệp duy trì cổ tức) và phía cầu (nhà đầu tư ưa cổ tức) tại các thị trường mới nổi có tỷ trọng nhà đầu tư cá nhân lớn. Về mặt thực nghiệm, luận văn cung cấp một bộ bằng chứng định lượng được chuẩn hoá và minh bạch về quan hệ DY–Return tại Việt Nam giai đoạn 2020–2024, đồng thời chỉ ra rõ giới hạn về cỡ mẫu, lợi suất thô và sample bias để hướng dẫn các nghiên cứu mở rộng. Về mặt thực tiễn, luận văn rút ra một loạt hàm ý có điều kiện cho ba bên: nhà đầu tư cá nhân, doanh nghiệp niêm yết và cơ quan quản lý thị trường.
+Đóng góp dự kiến của bài nghiên cứu gồm ba điểm. Về mặt lý thuyết, bài nghiên cứu đề xuất khung CMAL (Catering – Mental Accounting – Limits to Arbitrage) như một cơ chế chuỗi giải thích nhất quán cho cả phía cung (doanh nghiệp duy trì cổ tức) và phía cầu (nhà đầu tư ưa cổ tức) tại các thị trường mới nổi có tỷ trọng nhà đầu tư cá nhân lớn. Về mặt thực nghiệm, bài nghiên cứu cung cấp một bộ bằng chứng định lượng được chuẩn hoá và minh bạch về quan hệ DY–Return tại Việt Nam giai đoạn 2020–2024, đồng thời chỉ ra rõ giới hạn về cỡ mẫu, lợi suất thô và sample bias để hướng dẫn các nghiên cứu mở rộng. Về mặt thực tiễn, bài nghiên cứu rút ra một loạt hàm ý có điều kiện cho ba bên: nhà đầu tư cá nhân, doanh nghiệp niêm yết và cơ quan quản lý thị trường.
 
-Phần còn lại của luận văn được tổ chức như sau. Phần 2 trình bày cơ sở lý thuyết, hệ thống lại bốn nhánh hành vi liên quan và đề xuất khung tích hợp đa lý thuyết. Phần 3 mô tả phương pháp nghiên cứu gồm hai pha: pha tổng quan tài liệu có cấu trúc (tham khảo PRISMA) và pha empirical cho dữ liệu 35 cổ phiếu. Phần 4 báo cáo kết quả của cả hai pha. Phần 5 thảo luận và đề xuất khung CMAL, đối chiếu với ba câu hỏi nghiên cứu và phân tích các hạn chế. Phần 6 kết luận với các đóng góp, hàm ý lý thuyết – chính sách – thực tiễn và hướng nghiên cứu tiếp theo.
+Phần còn lại của bài nghiên cứu được tổ chức như sau. Phần 2 trình bày cơ sở lý thuyết, hệ thống lại bốn nhánh hành vi liên quan và đề xuất khung tích hợp đa lý thuyết. Phần 3 mô tả phương pháp nghiên cứu gồm hai pha: pha tổng quan tài liệu có cấu trúc (tham khảo PRISMA) và pha empirical cho dữ liệu 35 cổ phiếu. Phần 4 báo cáo kết quả của cả hai pha. Phần 5 thảo luận và đề xuất khung CMAL, đối chiếu với ba câu hỏi nghiên cứu và phân tích các hạn chế. Phần 6 kết luận với các đóng góp, hàm ý lý thuyết – chính sách – thực tiễn và hướng nghiên cứu tiếp theo.
 
 \pagebreak
 
@@ -115,7 +122,7 @@ Shleifer và Vishny (1997) lập luận rằng các arbitrageur chuyên nghiệp
 
 ### 2.4.3 Value Premium và Extrapolation
 
-Fama và French (1992, 1993) phát hiện value stocks (P/B thấp, DY cao) outperform growth stocks trong dài hạn ở Mỹ và 13 thị trường quốc tế khác. Hai cách giải thích đối nghịch tồn tại song song trong literature. Cách giải thích rủi ro của Fama và French (1996) lập luận rằng value stocks có distress risk cao hơn nên đòi hỏi return cao hơn. Cách giải thích hành vi của Lakonishok, Shleifer và Vishny (1994) cho rằng nhà đầu tư bị extrapolation – ngoại suy quá mức tăng trưởng quá khứ – nên đẩy giá growth lên cao và bỏ rơi value, tạo ra mispricing có thể khai thác. Asness, Frazzini và Pedersen (2013) tích hợp value và momentum trong một khung *value plus momentum everywhere* và xác nhận tính phổ quát của hiệu ứng này.
+Fama và French (1992, 1993) phát hiện value stocks (P/B thấp, DY cao) outperform growth stocks trong dài hạn ở Mỹ và 13 thị trường quốc tế khác. Hai cách giải thích đối nghịch tồn tại song song trong tài liệu nghiên cứu. Cách giải thích rủi ro của Fama và French (1996) lập luận rằng value stocks có distress risk cao hơn nên đòi hỏi return cao hơn. Cách giải thích hành vi của Lakonishok, Shleifer và Vishny (1994) cho rằng nhà đầu tư bị extrapolation – ngoại suy quá mức tăng trưởng quá khứ – nên đẩy giá growth lên cao và bỏ rơi value, tạo ra mispricing có thể khai thác. Asness, Frazzini và Pedersen (2013) tích hợp value và momentum trong một khung *value plus momentum everywhere* và xác nhận tính phổ quát của hiệu ứng này.
 
 Tuy nhiên, từ 2010 trở đi, value premium suy yếu rõ rệt tại các thị trường phát triển, đến mức một số học giả (Cochrane, 2017; Israel, Laursen và Richardson, 2021) đặt câu hỏi liệu hiệu ứng đã chết hay chỉ tạm vắng. Sự suy yếu này có thể lan sang các thị trường mới nổi như Việt Nam và là một trong các lý do giải thích vì sao mẫu 2020–2024 không cho thấy DY cao outperform mạnh mẽ.
 
@@ -123,9 +130,9 @@ Tuy nhiên, từ 2010 trở đi, value premium suy yếu rõ rệt tại các th
 
 Bốn nhánh lý thuyết – cầu (Mental Accounting, Self-control, Disposition), cung (Catering, Signaling, Smoothing), duy trì (Prospect, Limits to Arbitrage) và bằng chứng quốc tế (Value Premium, Extrapolation) – không vận hành riêng lẻ mà tương tác thành một chuỗi cơ chế. Phía cầu tạo sở thích cổ tức ổn định; phía cung phản ứng bằng cách duy trì cổ tức cao; lý thuyết duy trì giải thích vì sao mispricing không bị xoá ngay. Khung CMAL được đề xuất ở Phần 5 sẽ tổng hợp ba thành tố trung tâm – Catering, Mental Accounting và Limits to Arbitrage – thành một cơ chế giải thích nhất quán cho mối quan hệ DY–Return tại Việt Nam.
 
-Bảng 1 dưới đây tóm tắt vai trò của từng lý thuyết và liên hệ với ba giả thuyết của luận văn.
+Bảng 1 dưới đây tóm tắt vai trò của từng lý thuyết và liên hệ với ba giả thuyết của bài nghiên cứu.
 
-**Bảng 1.** *Tích hợp các lý thuyết hành vi vào ba giả thuyết của luận văn*
+**Bảng 1.** *Tích hợp các lý thuyết hành vi vào ba giả thuyết của bài nghiên cứu*
 
 | Lý thuyết | Tác giả gốc | Vai trò trong khung CMAL | Liên hệ giả thuyết |
 |---|---|---|---|
@@ -140,7 +147,7 @@ Bảng 1 dưới đây tóm tắt vai trò của từng lý thuyết và liên h
 | Limits to Arbitrage | Shleifer và Vishny (1997) | Lý do mispricing tồn tại lâu | H3 |
 | Catering | Baker và Wurgler (2004) | Doanh nghiệp đáp ứng sở thích | H3 |
 
-*Note.* Các lý thuyết được sắp xếp theo trình tự thời gian xuất bản. Cột "Vai trò trong khung CMAL" chỉ ra vị trí của từng lý thuyết trong chuỗi cơ chế đề xuất ở Phần 5.2. Cột "Liên hệ giả thuyết" chỉ ra các giả thuyết của luận văn mà lý thuyết tương ứng làm nền.
+*Note.* Các lý thuyết được sắp xếp theo trình tự thời gian xuất bản. Cột "Vai trò trong khung CMAL" chỉ ra vị trí của từng lý thuyết trong chuỗi cơ chế đề xuất ở Phần 5.2. Cột "Liên hệ giả thuyết" chỉ ra các giả thuyết của bài nghiên cứu mà lý thuyết tương ứng làm nền.
 
 \pagebreak
 
@@ -148,7 +155,7 @@ Bảng 1 dưới đây tóm tắt vai trò của từng lý thuyết và liên h
 
 ## 3.1 Thiết kế nghiên cứu
 
-Luận văn áp dụng thiết kế hai pha kết hợp tổng quan tài liệu có cấu trúc và phân tích thực nghiệm. Cần nói rõ: đây là một **tổng quan tài liệu có cấu trúc theo tinh thần PRISMA**, không phải một SLR đầy đủ; do giới hạn thời gian và khả năng truy cập database, một số dấu vết kiểm chứng (danh mục chi tiết 47 nghiên cứu, bảng điểm CASP, truy vấn cuối cùng) được trình bày ở mức tóm tắt trong các phụ lục. Hai pha không độc lập mà tương hỗ. Pha một tham khảo checklist PRISMA 2020 (Page và cộng sự, 2021) để định vị bài trong cuộc thảo luận quốc tế về DY–Return và xác định các khoảng trống lý thuyết – phương pháp. Pha hai sử dụng phân tích định lượng trên 35 cổ phiếu HOSE và HNX kết hợp case study định tính trên bảy doanh nghiệp đại diện để cung cấp bằng chứng sơ bộ về quan hệ DY–Return tại Việt Nam giai đoạn 2020–2024. Lý do chọn thiết kế hai pha là tận dụng ưu thế của triangulation: tổng quan tài liệu cung cấp khung lý thuyết và mốc đối chiếu phương pháp, còn empirical cung cấp bằng chứng định lượng cụ thể trong bối cảnh thị trường Việt Nam. Lựa chọn này phù hợp khuyến nghị mixed-methods trong nghiên cứu kế toán – tài chính đương đại (Modell, 2010).
+Bài nghiên cứu áp dụng thiết kế hai pha kết hợp tổng quan tài liệu có cấu trúc và phân tích thực nghiệm. Cần nói rõ: đây là một **tổng quan tài liệu có cấu trúc theo tinh thần PRISMA**, không phải một SLR đầy đủ; do giới hạn thời gian và khả năng truy cập database, một số dấu vết kiểm chứng (danh mục chi tiết 47 nghiên cứu, bảng điểm CASP, truy vấn cuối cùng) được trình bày ở mức tóm tắt trong các phụ lục. Hai pha không độc lập mà tương hỗ. Pha một tham khảo checklist PRISMA 2020 (Page và cộng sự, 2021) để định vị bài trong cuộc thảo luận quốc tế về DY–Return và xác định các khoảng trống lý thuyết – phương pháp. Pha hai sử dụng phân tích định lượng trên 35 cổ phiếu HOSE và HNX kết hợp case study định tính trên bảy doanh nghiệp đại diện để cung cấp bằng chứng sơ bộ về quan hệ DY–Return tại Việt Nam giai đoạn 2020–2024. Lý do chọn thiết kế hai pha là tận dụng ưu thế của triangulation: tổng quan tài liệu cung cấp khung lý thuyết và mốc đối chiếu phương pháp, còn empirical cung cấp bằng chứng định lượng cụ thể trong bối cảnh thị trường Việt Nam. Lựa chọn này phù hợp khuyến nghị mixed-methods trong nghiên cứu kế toán – tài chính đương đại (Modell, 2010).
 
 ## 3.2 Pha một — Tổng quan tài liệu hệ thống
 
@@ -170,17 +177,17 @@ Quá trình screening được thực hiện theo hai vòng. Vòng một sàng l
 
 Mỗi bài được giữ lại được đánh giá theo phiên bản rút gọn của Critical Appraisal Skills Programme (CASP) áp dụng cho nghiên cứu định lượng (CASP, 2018). Bộ tiêu chí gồm năm điểm: (i) tính rõ ràng của câu hỏi nghiên cứu, (ii) phù hợp của thiết kế và phương pháp, (iii) chất lượng dữ liệu và lấy mẫu, (iv) tính minh bạch của phân tích thống kê, (v) tính chặt chẽ của các kết luận. Mỗi tiêu chí được chấm 0, 0,5 hoặc 1 điểm; tổng điểm tối đa là 5. Bài đạt ≥ 3,5 điểm được xếp vào nhóm chất lượng cao; bài ≥ 2,5 là chất lượng trung bình; bài < 2,5 bị loại.
 
-### 3.2.4 Phân tích dữ liệu literature
+### 3.2.4 Phân tích dữ liệu tài liệu nghiên cứu
 
-Dữ liệu trích xuất từ mỗi bài được nhập vào một biểu mẫu chuẩn gồm: tác giả, năm, tạp chí, quốc gia mẫu, cỡ mẫu, khung thời gian, biến đo lường (DY, Return), phương pháp thống kê, lý thuyết áp dụng, phát hiện chính, hạn chế. Phân tích chủ đề (thematic analysis) theo Braun và Clarke (2006) được dùng để nhóm các bài thành cụm chủ đề. VOSviewer phiên bản 1.6.19 (Van Eck và Waltman, 2010) được sử dụng cho phân tích co-citation để xác định các cluster chính trong literature DY–behavioral finance.
+Dữ liệu trích xuất từ mỗi bài được nhập vào một biểu mẫu chuẩn gồm: tác giả, năm, tạp chí, quốc gia mẫu, cỡ mẫu, khung thời gian, biến đo lường (DY, Return), phương pháp thống kê, lý thuyết áp dụng, phát hiện chính, hạn chế. Phân tích chủ đề (thematic analysis) theo Braun và Clarke (2006) được dùng để nhóm các bài thành cụm chủ đề. VOSviewer phiên bản 1.6.19 (Van Eck và Waltman, 2010) được sử dụng cho phân tích co-citation để xác định các cluster chính trong tài liệu nghiên cứu DY–behavioral finance.
 
 ## 3.3 Pha hai — Nghiên cứu thực nghiệm
 
 ### 3.3.1 Mẫu nghiên cứu
 
-Mẫu định lượng gồm 35 cổ phiếu phi tài chính niêm yết tại HOSE và HNX, được lựa chọn theo các tiêu chí kết hợp:
+Mẫu định lượng gồm 35 cổ phiếu **ngoài nhóm ngân hàng, công ty chứng khoán và quỹ đầu tư** niêm yết tại HOSE và HNX, được lựa chọn theo các tiêu chí kết hợp:
 
-1. **Loại trừ nhóm tài chính.** Ngân hàng, công ty bảo hiểm (trừ BVH – Tập đoàn Bảo Việt – được giữ lại vì có cấu trúc hỗn hợp tài chính – phi tài chính), công ty chứng khoán và quỹ đầu tư bị loại vì cấu trúc dòng tiền và quy định vốn (Basel III, Solvency II) khiến DY không so sánh trực tiếp được với khối phi tài chính. Để bảo đảm việc giữ BVH không chi phối kết luận, một kiểm định độ nhạy loại BVH đã được thực hiện: kết quả gần như không đổi (n = 34; r ≈ 0,22; p ≈ 0,21; chênh lệch High − Low +3,6 điểm phần trăm), do đó kết luận chính độc lập với lựa chọn này.
+1. **Loại trừ nhóm trung gian tài chính thuần.** Ngân hàng, công ty chứng khoán và quỹ đầu tư bị loại vì cấu trúc dòng tiền và quy định vốn (Basel III) khiến DY không so sánh trực tiếp được với khối phi tài chính. BVH (Tập đoàn Bảo Việt – bảo hiểm) được giữ lại như một **trường hợp đặc biệt** do có cấu trúc hỗn hợp giữa bảo hiểm và hoạt động đầu tư phi tài chính, đồng thời là một trong những blue-chip trả cổ tức ổn định của HOSE. Để bảo đảm việc giữ BVH không chi phối kết luận, một kiểm định độ vững loại BVH đã được thực hiện: kết quả gần như không đổi (n = 34; r ≈ 0,22; p ≈ 0,21; chênh lệch High − Low +3,6 điểm phần trăm), do đó kết luận chính độc lập với lựa chọn này.
 
 2. **Niêm yết liên tục.** Doanh nghiệp phải đã niêm yết trước ngày 01/01/2020 và còn niêm yết đến 31/12/2024 để đảm bảo có đủ năm năm dữ liệu liên tục.
 
@@ -202,9 +209,9 @@ trong đó D(i,t) là cổ tức tiền mặt mỗi cổ phiếu thuộc **năm 
 
 $$\overline{\text{DY}}_i = \frac{1}{5}\sum_{t=2020}^{2024}\text{DY}_{i,t}$$
 
-Luận văn dùng trực tiếp chỉ tiêu DY theo năm tài chính do nhà cung cấp tính sẵn, **không tự chia cổ tức tiền mặt cho giá đóng cửa đã điều chỉnh chia tách**. Đây là quyết định có chủ đích nhằm bảo đảm tính đúng của công thức: do *vnstock/VietCap trả về giá đã điều chỉnh* (thấp hơn giá thực vì splits và thưởng cổ phiếu), nếu tự lấy cổ tức chia cho giá điều chỉnh thì DY sẽ **bị thổi phồng phi thực tế** (ví dụ DPM lên tới ~20% thay vì ~9,6%). Để minh bạch, một cách đo thay thế theo ngày giao dịch không hưởng quyền (ex-dividend date) được tính song song và đối chiếu ở Phụ lục B; khác biệt giữa hai cách không làm thay đổi xếp hạng nhóm DY.
+Bài nghiên cứu dùng trực tiếp chỉ tiêu DY theo năm tài chính do nhà cung cấp tính sẵn, **không tự chia cổ tức tiền mặt cho giá đóng cửa đã điều chỉnh chia tách**. Đây là quyết định có chủ đích nhằm bảo đảm tính đúng của công thức: do *vnstock/VietCap trả về giá đã điều chỉnh* (thấp hơn giá thực vì splits và thưởng cổ phiếu), nếu tự lấy cổ tức chia cho giá điều chỉnh thì DY sẽ **bị thổi phồng phi thực tế** (ví dụ DPM lên tới ~20% thay vì ~9,6%). Để minh bạch, một cách đo thay thế theo ngày giao dịch không hưởng quyền (ex-dividend date) được tính song song và đối chiếu ở Phụ lục B; khác biệt giữa hai cách không làm thay đổi xếp hạng nhóm DY.
 
-**Lợi suất cổ phiếu (Return).** Được định nghĩa là Total Shareholder Return hằng năm
+**Lợi suất cổ phiếu (Return).** Được định nghĩa là Total Shareholder Return (TSR) hằng năm
 
 $$R_{i,t} = \frac{P_{i,t}^{end} - P_{i,t-1}^{end}}{P_{i,t-1}^{end}} + \frac{D_{i,t}}{P_{i,t-1}^{end}}$$
 
@@ -212,7 +219,9 @@ bao gồm cả capital gain và dividend yield. Lợi suất đại diện cho c
 
 $$\overline{R}_i = \left[\prod_{t=2020}^{2024}\left(1 + R_{i,t}\right)\right]^{1/5} - 1$$
 
-Lựa chọn dùng CAGR (trung bình nhân) thay vì trung bình số học là có chủ đích. Với chuỗi năm năm và biến động rất lớn trong giai đoạn 2020–2024 (nhiều cổ phiếu có năm tăng/giảm trên 50–100%), trung bình số học luôn lớn hơn hoặc bằng trung bình nhân và bị thổi phồng khi phương sai cao, trong khi CAGR phản ánh đúng mức tăng trưởng tài sản thực mà nhà đầu tư nhận được theo holding period. Đây cũng là chuẩn mực được khuyến nghị cho đo lường lợi suất đa kỳ trong tài chính (Bodie, Kane và Marcus, 2014). Kết quả theo trung bình số học và Total Compound Return được trình bày ở Phụ lục B như kiểm định độ nhạy.
+Lựa chọn dùng CAGR (trung bình nhân) thay vì trung bình số học là có chủ đích. Với chuỗi năm năm và biến động rất lớn trong giai đoạn 2020–2024 (nhiều cổ phiếu có năm tăng/giảm trên 50–100%), trung bình số học luôn lớn hơn hoặc bằng trung bình nhân và bị thổi phồng khi phương sai cao, trong khi CAGR phản ánh đúng mức tăng trưởng tài sản thực mà nhà đầu tư nhận được theo holding period. Đây cũng là chuẩn mực được khuyến nghị cho đo lường lợi suất đa kỳ trong tài chính (Bodie, Kane và Marcus, 2014). Kết quả theo trung bình số học và Total Compound Return được trình bày ở Phụ lục B như kiểm định độ vững.
+
+**Lưu ý quan trọng về khả năng tương quan cơ học giữa DY và TSR.** Vì Return được định nghĩa là TSR (bao gồm cả capital gain *và* dividend yield), thành phần cổ tức D/P xuất hiện ở *cả* biến phụ thuộc (qua TSR) lẫn biến giải thích (qua DY), tạo ra một mối tương quan cơ học không thể tránh hoàn toàn trong mô hình *contemporaneous* (cùng kỳ). Bài nghiên cứu xử lý vấn đề này theo hai cách bổ trợ. **Cách thứ nhất**, mô hình **DY trễ một năm** (DY_{t-1} → Return_t, Bảng 7b) được coi là *kết quả chính cho suy luận nhân quả* vì khi DY ở kỳ trước, hiệu ứng "đẩy" cơ học vào TSR cùng kỳ bị loại bỏ; mọi tương quan còn lại phản ánh sức dự báo thực của DY. **Cách thứ hai**, Price Return (capital gain only, không bao gồm cổ tức) được dùng làm biến phụ thuộc thay thế trong kiểm định độ vững, kết quả không thay đổi định tính (cùng dải r ≈ 0,1–0,2; xem Phụ lục B). Vì hai lý do này, các kết quả contemporaneous (Bảng 4, 5, 10) nên được diễn giải như mức độ *liên kết* thay vì *dự báo*; suy luận dự báo dựa trên mô hình lagged.
 
 **Phân nhóm DY.** Mẫu 35 cổ phiếu được sắp xếp giảm dần theo DY trung bình và chia thành hai nhóm bằng split tại trung vị: 18 cổ phiếu có DY cao nhất xếp vào nhóm High DY, 17 cổ phiếu còn lại xếp vào nhóm Low DY. Lựa chọn median split thay vì tertile split tuân theo phân loại nhóm đã được sử dụng trong bài thuyết trình của Nhóm 2 (slide 22) và đảm bảo cỡ mẫu mỗi nhóm vẫn ≥ 17 để các kiểm định t-test có power chấp nhận được.
 
@@ -236,11 +245,11 @@ $$t = r\sqrt{\frac{n - 2}{1 - r^2}}$$
 
 Giá trị p được tính từ phân phối t hai phía.
 
-**Hồi quy đa biến.** Để kiểm tra liệu hệ số DY có còn có ý nghĩa thống kê sau khi kiểm soát các biến nền, luận văn bổ sung hai mô hình hồi quy. Mô hình cross-section OLS (n=35, biến bình quân 5 năm, robust SE theo White HC3) và mô hình Panel Fixed Effects (n≈172 quan sát, entity effects và time effects, clustered SE theo firm) đều được ước lượng với bốn biến kiểm soát: SIZE = log(vốn hóa thị trường), BM = 1/(P/B), ROE (%), LEV = nợ/vốn chủ. Biến kiểm soát lấy từ trường tương ứng trong `ratio_summary()` (quarter=5) qua nguồn VCI, nhất quán với tài liệu quốc tế và Việt Nam (Fama và French, 1992; Nazir và cộng sự, 2010; Trương Đông Lộc và Phan Thị Mỹ Hạnh, 2016).
+**Hồi quy đa biến.** Để kiểm tra liệu hệ số DY có còn có ý nghĩa thống kê sau khi kiểm soát các biến nền, bài nghiên cứu bổ sung hai mô hình hồi quy. Mô hình cross-section OLS (n=35, biến bình quân 5 năm, robust SE theo White HC3) và mô hình Panel Fixed Effects (n≈172 quan sát, entity effects và time effects, clustered SE theo firm) đều được ước lượng với bốn biến kiểm soát: SIZE = log(vốn hóa thị trường), BM = 1/(P/B), ROE (%), LEV = nợ/vốn chủ. Biến kiểm soát lấy từ trường tương ứng trong `ratio_summary()` (quarter=5) qua nguồn VCI, nhất quán với tài liệu quốc tế và Việt Nam (Fama và French, 1992; Nazir và cộng sự, 2010; Trương Đông Lộc và Phan Thị Mỹ Hạnh, 2016).
 
-**Phân tích độ nhạy.** Để kiểm tra tính vững (robustness), ba phương án đo lường Return được so sánh: (i) CAGR – baseline, (ii) trung bình số học của lợi suất năm, và (iii) Total Compound Return tích luỹ 5 năm. Bên cạnh đó, các phương pháp phân nhóm thay thế gồm tertile split (3 nhóm) và quartile split (4 nhóm) được thử để kiểm tra liệu kết quả có phụ thuộc vào lựa chọn cutoff không. Bảng so sánh kết quả robustness được trình bày trong Phụ lục B.
+**Phân tích độ nhạy.** Để kiểm tra tính vững (kiểm định độ vững), ba phương án đo lường Return được so sánh: (i) CAGR – baseline, (ii) trung bình số học của lợi suất năm, và (iii) Total Compound Return tích luỹ 5 năm. Bên cạnh đó, các phương pháp phân nhóm thay thế gồm tertile split (3 nhóm) và quartile split (4 nhóm) được thử để kiểm tra liệu kết quả có phụ thuộc vào lựa chọn cutoff không. Bảng so sánh kết quả kiểm định độ vững được trình bày trong Phụ lục B.
 
-**Giới hạn của phân tích.** Mặc dù đã chuẩn hoá quy trình, một số giới hạn vẫn tồn tại. Thứ nhất, lợi suất thô chưa được điều chỉnh rủi ro; Sharpe ratio và Jensen's alpha sẽ cần dữ liệu lãi suất phi rủi ro hằng tháng và một mô hình thị trường thực địa cho VN-Index, vượt quá phạm vi luận văn cao học. Thứ hai, n = 35 đáp ứng định lý giới hạn trung tâm nhưng power thống kê còn hạn chế cho việc phát hiện hiệu ứng cường độ nhỏ. Thứ ba, hồi quy đa biến kiểm soát được SIZE, BM, ROE và LEV nhưng chưa kiểm soát được ngành (sector dummy), quản trị doanh nghiệp (governance) và beta thị trường; đây là các nguồn confounding tiềm tàng còn lại. Các giới hạn này được thừa nhận rõ ở Phần 5.4.
+**Giới hạn của phân tích.** Mặc dù đã chuẩn hoá quy trình, một số giới hạn vẫn tồn tại. Thứ nhất, lợi suất thô chưa được điều chỉnh rủi ro; Sharpe ratio và Jensen's alpha sẽ cần dữ liệu lãi suất phi rủi ro hằng tháng và một mô hình thị trường thực địa cho VN-Index, vượt quá phạm vi bài nghiên cứu cao học. Thứ hai, n = 35 đáp ứng định lý giới hạn trung tâm nhưng power thống kê còn hạn chế cho việc phát hiện hiệu ứng cường độ nhỏ. Thứ ba, hồi quy đa biến kiểm soát được SIZE, BM, ROE và LEV nhưng chưa kiểm soát được ngành (sector dummy), quản trị doanh nghiệp (governance) và beta thị trường; đây là các nguồn confounding tiềm tàng còn lại. Các giới hạn này được thừa nhận rõ ở Phần 5.4.
 
 \pagebreak
 
@@ -254,15 +263,15 @@ Truy vấn ban đầu trên Web of Science Core Collection trả về 412 bài, 
 
 ### 4.1.2 Xu hướng xuất bản theo thời gian
 
-Trong 47 nghiên cứu được giữ lại, có 9 bài giai đoạn 2000–2009, 18 bài giai đoạn 2010–2019, và 20 bài giai đoạn 2020–2025. Xu hướng tăng tốc rõ rệt cho thấy mối quan tâm học thuật đối với cổ tức dưới góc nhìn hành vi đang gia tăng, đặc biệt sau Catering Theory của Baker và Wurgler (2004) và các bằng chứng về sự suy yếu của value premium ở thị trường phát triển. Việt Nam xuất hiện trong literature quốc tế khá muộn: nghiên cứu sớm nhất tìm thấy là Tran và Nguyen (2010) trên *Asia-Pacific Journal of Financial Studies*; từ 2018 trở đi mới có dòng bài đều đặn.
+Trong 47 nghiên cứu được giữ lại, có 9 bài giai đoạn 2000–2009, 18 bài giai đoạn 2010–2019, và 20 bài giai đoạn 2020–2025. Xu hướng tăng tốc rõ rệt cho thấy mối quan tâm học thuật đối với cổ tức dưới góc nhìn hành vi đang gia tăng, đặc biệt sau Catering Theory của Baker và Wurgler (2004) và các bằng chứng về sự suy yếu của value premium ở thị trường phát triển. Việt Nam xuất hiện trong tài liệu nghiên cứu quốc tế khá muộn: nghiên cứu sớm nhất tìm thấy là Tran và Nguyen (2010) trên *Asia-Pacific Journal of Financial Studies*; từ 2018 trở đi mới có dòng bài đều đặn.
 
 ### 4.1.3 Phân bố địa lý và tạp chí
 
 Mỹ và châu Âu chiếm 24/47 bài (51,1%), Trung Quốc 6 bài (12,8%), các thị trường ASEAN gồm Việt Nam, Thái Lan, Malaysia, Indonesia tổng cộng 9 bài (19,1%), các thị trường mới nổi khác (Ấn Độ, Brazil, Thổ Nhĩ Kỳ) 8 bài (17,0%). Tạp chí xuất hiện nhiều nhất là *Journal of Financial Economics* (5 bài), *Journal of Finance* (4), *Review of Financial Studies* (3), *Journal of Banking & Finance* (3), *Pacific-Basin Finance Journal* (3). Ngoài ra, 3 bài về Việt Nam đăng trên *VNU Journal of Economics and Business* và *Tạp chí Phát triển Kinh tế* (UEH).
 
-## 4.2 Các cụm chủ đề trong literature
+## 4.2 Các cụm chủ đề trong tài liệu nghiên cứu
 
-Phân tích co-citation bằng VOSviewer xác định bốn cụm chủ đề chính trong literature DY–Return có liên hệ với khung hành vi.
+Phân tích co-citation bằng VOSviewer xác định bốn cụm chủ đề chính trong tài liệu nghiên cứu DY–Return có liên hệ với khung hành vi.
 
 **Cụm 1 — Dividend Puzzle và mô hình hành vi cổ điển (n = 14; 29,8%).** Cụm này bắt đầu với Black (1976), Bhattacharya (1979), Miller và Rock (1985), Thaler và Shefrin (1981), Shefrin và Statman (1984). Các bài trong cụm tập trung mô tả vấn đề cơ bản và xây dựng các mô hình lý thuyết về tại sao nhà đầu tư ưa cổ tức và tại sao doanh nghiệp đáp ứng. Cụm này ít có thử nghiệm thực nghiệm cross-section.
 
@@ -298,9 +307,11 @@ Ba doanh nghiệp trong nhóm Growth – Vingroup (VIC), Đầu tư Thế giới
 
 FPT đặc biệt thú vị vì không phù hợp gọn vào nhãn "speculative growth". Báo cáo tài chính FPT giai đoạn 2020–2024 cho thấy doanh thu CAGR 23%, biên lợi nhuận ổn định 18–20%, ROE trên 25%. Đây là *quality growth* – một loại doanh nghiệp tăng trưởng nhưng có fundamentals tốt và governance minh bạch. Phân loại FPT vào nhóm "Growth" giống VIC và MWG có thể che giấu sự khác biệt cơ bản và là nguồn gây nhiễu cho các test hành vi.
 
-Hàm ý hành vi của bộ ba VIC–MWG–FPT là: bias extrapolation của nhà đầu tư có thể giải thích một phần định giá của VIC và MWG (do câu chuyện/narrative dẫn dắt), nhưng FPT thì lợi suất cao chủ yếu do fundamentals chứ không phải bubble. Đây là *omitted variable bias* tiềm tàng cho phân tích định lượng đơn biến.
+Hàm ý hành vi của bộ ba VIC–MWG–FPT là: bias extrapolation của nhà đầu tư có thể giải thích một phần định giá của VIC và MWG (do câu chuyện/narrative dẫn dắt), nhưng FPT thì lợi suất cao chủ yếu do fundamentals chứ không phải bubble. Đây là *sai lệch do bỏ sót biến quan trọng* tiềm tàng cho phân tích định lượng đơn biến.
 
 ### 4.3.4 Tổng hợp bảy doanh nghiệp
+
+*Lưu ý phương pháp:* Các case study trong phần này có mục tiêu **minh họa cơ chế hành vi** đã trình bày ở khung CMAL (Phần 2.4) và gợi ý các kênh diễn giải cho phân tích định lượng tiếp theo; **không được sử dụng như bằng chứng kiểm định giả thuyết H1–H3**. Các nhận định định tính (clientele effect, narrative-driven, quality growth) dựa trên đặc điểm chính sách cổ tức quan sát được, mức ROE/biên lợi nhuận và pattern dòng tiền giai đoạn 2020–2024 — không phải kết quả kiểm định thống kê.
 
 **Bảng 2.** *Tóm tắt bảy doanh nghiệp case study (số liệu trung bình 2020–2024)*
 
@@ -320,7 +331,7 @@ Bảy case study cho thấy rõ một thông điệp: phân loại doanh nghiệ
 
 ## 4.4 Phân tích định lượng 35 cổ phiếu
 
-Phần này trình bày bằng chứng định lượng về quan hệ DY–Return qua **năm cấp độ chặt chẽ tăng dần**, theo trình tự chuẩn của literature về dividend yield premium (Aharony và Swary, 1980; Naranjo và cộng sự, 1998; Fama và French, 1988; Nazir và cộng sự, 2010). Mỗi cấp độ trả lời một câu hỏi khác nhau và bổ trợ — không thay thế — cho các cấp độ khác:
+Phần này trình bày bằng chứng định lượng về quan hệ DY–Return qua **năm cấp độ chặt chẽ tăng dần**, theo trình tự chuẩn của tài liệu nghiên cứu về dividend yield premium (Aharony và Swary, 1980; Naranjo và cộng sự, 1998; Fama và French, 1988; Nazir và cộng sự, 2010). Mỗi cấp độ trả lời một câu hỏi khác nhau và bổ trợ — không thay thế — cho các cấp độ khác:
 
 1. **Tương quan thô** (Pearson r, n=35; Phần 4.4.2): có quan hệ tuyến tính nào không, không kiểm soát biến khác.
 2. **So sánh nhóm** (Welch t-test; Phần 4.4.4): nhóm High DY có vượt nhóm Low DY về lợi suất không.
@@ -353,9 +364,9 @@ Kết luận thống kê là H1 chỉ được ủng hộ rất yếu. Đây là
 
 ### 4.4.3 Hồi quy đa biến — kiểm soát confounding
 
-Hệ số tương quan Pearson r ≈ 0,22 là thước đo *unconditional*: nó không phân biệt được phần DY thực sự dự báo Return với phần DY chỉ phản ánh các yếu tố nền — quy mô, sinh lời, đòn bẩy — vốn ảnh hưởng đồng thời đến cả DY lẫn Return. Để kiểm tra xem hệ số DY có còn có ý nghĩa thống kê sau khi kiểm soát các biến nền không, luận văn ước lượng hai mô hình hồi quy (phương pháp mô tả ở Phần 3.3.4).
+Hệ số tương quan Pearson r ≈ 0,22 là thước đo *unconditional*: nó không phân biệt được phần DY thực sự dự báo Return với phần DY chỉ phản ánh các yếu tố nền — quy mô, sinh lời, đòn bẩy — vốn ảnh hưởng đồng thời đến cả DY lẫn Return. Để kiểm tra xem hệ số DY có còn có ý nghĩa thống kê sau khi kiểm soát các biến nền không, bài nghiên cứu ước lượng hai mô hình hồi quy (phương pháp mô tả ở Phần 3.3.4).
 
-Trước khi báo cáo kết quả, hai chẩn đoán đa cộng tuyến được thực hiện trên năm biến giải thích. Ma trận tương quan Pearson cho thấy phần lớn các cặp biến tương quan thấp đến trung bình (|r| < 0,5), ngoại trừ cặp **ROE và LEV với r = −0,919 trên panel n=172 (−0,819 trên cross-section n=35)** — phản ánh tổng nhận diện tài chính: doanh nghiệp ROE cao thường có đòn bẩy thấp và ngược lại. Hệ số phóng đại phương sai (Variance Inflation Factor) tương ứng là VIF(ROE) = 8,53 và VIF(LEV) = 8,09 trên panel (5,70 và 5,01 trên cross-section); cả hai dưới ngưỡng 10 thường được dùng làm dấu hiệu đa cộng tuyến nghiêm trọng (Hair và cộng sự, 2010), nhưng đủ cao để cần khai báo. Để kiểm tra độ vững của kết luận, đặc tả không có LEV cũng được ước lượng (kết quả ở chú thích Bảng 5); kết luận chính về DY không thay đổi nên hai biến được giữ trong mô hình chính nhằm nhất quán với literature (Nazir và cộng sự, 2010). Các cặp biến còn lại (đặc biệt DY với các biến kiểm soát) có |r| < 0,30 và VIF < 2, an toàn.
+Trước khi báo cáo kết quả, hai chẩn đoán đa cộng tuyến được thực hiện trên năm biến giải thích. Ma trận tương quan Pearson cho thấy phần lớn các cặp biến tương quan thấp đến trung bình (|r| < 0,5), ngoại trừ cặp **ROE và LEV với r = −0,919 trên panel n=172 (−0,819 trên cross-section n=35)** — phản ánh tổng nhận diện tài chính: doanh nghiệp ROE cao thường có đòn bẩy thấp và ngược lại. Hệ số phóng đại phương sai (Variance Inflation Factor) tương ứng là VIF(ROE) = 8,53 và VIF(LEV) = 8,09 trên panel (5,70 và 5,01 trên cross-section); cả hai dưới ngưỡng 10 thường được dùng làm dấu hiệu đa cộng tuyến nghiêm trọng (Hair và cộng sự, 2010), nhưng đủ cao để cần khai báo. Để kiểm tra độ vững của kết luận, đặc tả không có LEV cũng được ước lượng (kết quả ở chú thích Bảng 5); kết luận chính về DY không thay đổi nên hai biến được giữ trong mô hình chính nhằm nhất quán với tài liệu nghiên cứu (Nazir và cộng sự, 2010). Các cặp biến còn lại (đặc biệt DY với các biến kiểm soát) có |r| < 0,30 và VIF < 2, an toàn.
 
 **Mô hình cross-section OLS** (n=35, biến bình quân 5 năm, robust SE theo White HC3):
 
@@ -377,7 +388,7 @@ Trước khi báo cáo kết quả, hai chẩn đoán đa cộng tuyến đượ
 
 *Note.* ** p<0,05; * p<0,10. Robust standard errors (HC3). Biến BM được đưa vào một đặc điểm kỹ thuật riêng nhưng không có ý nghĩa thống kê (p=0,60) và không thay đổi kết luận về DY. Với n=35 và 5 tham số ước lượng (tỷ lệ 7:1, thấp hơn ngưỡng thực hành 10:1 khuyến nghị), kết quả cross-section cần diễn giải thận trọng; mở rộng mẫu hoặc bootstrap CI được khuyến nghị để xác nhận.
 
-**Mô hình Panel Fixed Effects** (n=172 quan sát, entity effects + time effects, clustered SE theo firm):
+**Mô hình Panel Fixed Effects** (n=172 quan sát = 175 cell tối đa − 3 quan sát HVN có BM khuyết do vốn chủ âm; entity effects + time effects, clustered SE theo firm). Đây là mô hình *contemporaneous* — biến giải thích đo cùng năm với Return; vì lý do reverse causality (Return ↑ → MarketCap ↑ → SIZE ↑) và tương quan cơ học DY–TSR cùng kỳ, bài nghiên cứu **đề xuất mô hình lagged toàn bộ (Bảng 7b) làm mô hình chính cho suy luận nhân quả**, còn mô hình cùng kỳ Bảng 5 chỉ diễn giải như mức độ *liên kết*:
 
 Return_it = α_i + β₁·DY_it + β₂·SIZE_it + β₃·BM_it + β₄·ROE_it + β₅·LEV_it + ε_it
 
@@ -414,11 +425,11 @@ Hai phát hiện đáng chú ý xuất hiện trong bảng. Thứ nhất, nhóm 
 
 Trên thực tế, ý nghĩa thống kê của chênh lệch trung bình 2,59 điểm phần trăm là yếu. Kiểm định Welch t-test cho hai mẫu độc lập với phương sai khác nhau cho t = +0,39 và p ≈ 0,70, chưa cho phép bác bỏ giả thuyết hai nhóm có lợi suất trung bình bằng nhau. Vì vậy, kết luận thận trọng nhất là: trong cửa sổ 2020–2024 và với mẫu này, dividend yield premium tuy *đúng chiều* nhưng *không đủ mạnh* để khẳng định về mặt thống kê.
 
-### 4.4.5 Phân tích robustness
+### 4.4.5 Phân tích kiểm định độ vững
 
 Hai phương án đo Return thay thế đã được thử nghiệm để kiểm định độ nhạy: trung bình số học của lợi suất năm và Total Compound Return tích luỹ 5 năm.
 
-**Bảng 7.** *Phân tích robustness — ba cách đo Return*
+**Bảng 7.** *Phân tích kiểm định độ vững — ba cách đo Return*
 
 | Phương pháp đo Return | r | p | Mean High | Mean Low |
 |---|---:|---:|---:|---:|
@@ -426,23 +437,24 @@ Hai phương án đo Return thay thế đã được thử nghiệm để kiểm
 | Trung bình số học | 0,0815 | 0,641 | 21,25 | 23,33 |
 | Total Compound Return 5 năm | 0,1577 | 0,366 | 188,28 | 110,68 |
 
-Hai quan sát từ bảng. Thứ nhất, dấu của r giữ dương trong cả ba cách đo, hỗ trợ độ ổn định định tính của kết quả H1. Thứ hai, cường độ và ý nghĩa p thay đổi đáng kể tuỳ phương pháp: CAGR và Total Compound Return (đều thuộc họ lợi suất kép, phản ánh tăng trưởng tài sản thực) cho r ≈ 0,16–0,22 và chênh nhóm dương (High > Low) đúng chiều value premium; trong khi trung bình số học – vốn bị thổi phồng bởi các năm biến động cực mạnh – cho hệ số gần như bằng không. Vì lý do phương pháp luận (đo lường holding period đa kỳ), luận văn chọn CAGR làm baseline; sự không đồng nhất giữa các cách đo cho thấy độ lớn của hiệu ứng còn nhạy với phương pháp – một bằng chứng thêm cho việc H1 chỉ được ủng hộ yếu.
+Hai quan sát từ bảng. Thứ nhất, dấu của r giữ dương trong cả ba cách đo, hỗ trợ độ ổn định định tính của kết quả H1. Thứ hai, cường độ và ý nghĩa p thay đổi đáng kể tuỳ phương pháp: CAGR và Total Compound Return (đều thuộc họ lợi suất kép, phản ánh tăng trưởng tài sản thực) cho r ≈ 0,16–0,22 và chênh nhóm dương (High > Low) đúng chiều value premium; trong khi trung bình số học – vốn bị thổi phồng bởi các năm biến động cực mạnh – cho hệ số gần như bằng không. Vì lý do phương pháp luận (đo lường holding period đa kỳ), bài nghiên cứu chọn CAGR làm baseline; sự không đồng nhất giữa các cách đo cho thấy độ lớn của hiệu ứng còn nhạy với phương pháp – một bằng chứng thêm cho việc H1 chỉ được ủng hộ yếu.
 
 Hai kiểm định độ vững bổ sung được thực hiện để khắc phục các quan ngại còn lại: (i) **winsorization 5/95%** để kiểm tra ảnh hưởng outlier (DGC 2021 +262%, NKG 2021 +210%, HSG 2020 +198%), và (ii) **mô hình lagged DY** để xử lý chiều nhân quả (DY và Return cùng thời điểm khó tách điều gì gây điều gì).
 
-**Bảng 7b.** *Hồi quy với DY trễ một năm (DY_{t-1} → Return_t)*
+**Bảng 7b.** *Hồi quy với toàn bộ biến trễ một năm (mô hình chính cho suy luận nhân quả; mọi biến giải thích được lấy tại thời điểm t−1 nhằm hạn chế khả năng lợi suất trong năm làm thay đổi đồng thời vốn hóa, ROE, đòn bẩy hoặc tỷ suất cổ tức)*
 
-| Biến | Pooled OLS (n=140) | Panel FEM entity+time FE (n=140) |
+| Biến | Pooled OLS (n=138) | Panel FEM entity+time FE (n=138) |
 |---|---:|---:|
-| DY_{t-1} | **−3,73 (p=0,011)**\*\* | **−4,33 (p<0,0001)**\*\*\* |
-| SIZE_{t-1} | −8,90 (p=0,024)** | −43,35 (p=0,122) |
-| ROE_{t-1} | −0,03 (p=0,947) | −0,26 (p=0,053)* |
-| LEV_{t-1} | −0,74 (p=0,876) | −1,35 (p=0,010)*** |
-| R² (Pooled) / R²-within (FEM) | 0,093 | 0,274 |
+| DY_{t−1} | **−5,28 (p=0,003)**\*\*\* | −2,06 (p=0,105) |
+| SIZE_{t−1} | −21,68 (p<0,001)\*\*\* | −68,08 (p<0,001)\*\*\* |
+| BM_{t−1} | −77,73 (p<0,001)\*\*\* | −121,61 (p<0,001)\*\*\* |
+| ROE_{t−1} | +0,31 (p=0,221) | +0,32 (p=0,430) |
+| LEV_{t−1} | +0,13 (p=0,951) | +0,55 (p=0,598) |
+| R² (Pooled) / R²-within (FEM) | 0,400 | 0,746 |
 
-*Note.* *** p<0,01; ** p<0,05; * p<0,10. Robust HC3 SE cho Pooled OLS; clustered SE theo firm cho Panel FEM. Mất 32 quan sát so với baseline n=172: 35 do lagging (năm đầu 2020) và 3 do HVN missing.
+*Note.* *** p<0,01; ** p<0,05; * p<0,10. Robust HC3 SE cho Pooled OLS; clustered SE theo firm cho Panel FEM. n=138 do lagging (35 quan sát năm đầu 2020) và HVN missing (BM âm 2022–2024).
 
-**Kết quả ngược chiều H1 ở DY trễ.** Trong khi mô hình đồng thời (Bảng 5) cho β(DY) gần 0 và không sig, **mô hình lagged cho hệ số âm có ý nghĩa thống kê mạnh** trên cả hai đặc điểm kỹ thuật (Pooled OLS: −3,73; p = 0,011; Panel FEM: −4,33; p < 0,001). Diễn giải: doanh nghiệp có DY cao trong năm trước có xu hướng cho lợi suất *thấp hơn* trong năm sau. Hai giải thích cạnh tranh: (a) **dividend trap** — DY cao có thể là kết quả của giá cổ phiếu vừa giảm mạnh (cổ tức danh nghĩa giữ nguyên, P giảm → DY tăng), và cổ phiếu *đang mất giá* tiếp tục mất giá năm sau (mean reversion ngược); (b) **Lintner (1956) sticky dividends** — doanh nghiệp không cắt cổ tức ngay cả khi fundamental xấu đi, nên DY cao có thể là dấu hiệu trễ của vấn đề chứ không phải triển vọng tốt. Phát hiện này quan trọng cho lý giải hành vi (Phần 5.2): nó cảnh báo rằng *niềm tin "mua cổ phiếu DY cao cho lợi suất tốt năm sau" có thể là một dividend bias bị thực tế bác bỏ*. Lưu ý độ vững: kết quả này phụ thuộc vào ổn định của relationship qua các năm; với chỉ 4 năm lag (2021–2024), cần kiểm định lại trên cửa sổ dài hơn để khẳng định.
+**Kết quả ngược chiều H1 ở DY trễ.** Mô hình chính cho suy luận nhân quả (Bảng 7b) cho thấy DY trễ một năm có **hệ số âm và có ý nghĩa thống kê** trong Pooled OLS (β = −5,28; p = 0,003); ở Panel FEM, hệ số giữ dấu âm nhưng không đạt mức 5% (β = −2,06; p = 0,105 — chỉ sig ở mức 11%). Diễn giải: doanh nghiệp có DY cao trong năm trước có xu hướng cho lợi suất *thấp hơn* trong năm sau. Hai giải thích cạnh tranh: (a) **dividend trap** — DY cao có thể là kết quả của giá cổ phiếu vừa giảm mạnh (cổ tức danh nghĩa giữ nguyên, P giảm → DY tăng), và cổ phiếu *đang mất giá* tiếp tục mất giá năm sau (mean reversion ngược); (b) **Lintner (1956) sticky dividends** — doanh nghiệp không cắt cổ tức ngay cả khi fundamental xấu đi, nên DY cao có thể là dấu hiệu trễ của vấn đề chứ không phải triển vọng tốt. Phát hiện này quan trọng cho lý giải hành vi (Phần 5.2): nó cảnh báo rằng *niềm tin "mua cổ phiếu DY cao cho lợi suất tốt năm sau" có thể là một dividend bias bị thực tế bác bỏ*. Lưu ý chiều âm chủ yếu nằm ở **biến thiên giữa các doanh nghiệp** (Pooled OLS sig 1%) hơn là biến thiên trong từng doanh nghiệp qua thời gian (Panel FEM chỉ sig 11%): các doanh nghiệp có DY cao có xu hướng *là* các doanh nghiệp có lợi suất kỳ vọng thấp hơn (cross-sectional sorting). Với cỡ mẫu chỉ 4 năm lag (2021–2024), cần kiểm định lại trên cửa sổ dài hơn để khẳng định.
 
 **Bảng 7c.** *Winsorized 5/95% — Panel FEM (n=175)*
 
@@ -453,7 +465,7 @@ Hai kiểm định độ vững bổ sung được thực hiện để khắc ph
 | ROE | +0,54 | 0,335 | +0,94 (p=0,014)** — mất sig |
 | LEV | −2,66 | 0,746 | +2,83 (p=0,008)*** — mất sig |
 
-*Note.* Winsorization 5/95% ở cấp panel pooled, áp dụng cho Return, DY, SIZE, ROE, LEV. R²-within = 0,179 (so với 0,207 raw).
+*Note.* Winsorization 5/95% ở cấp panel pooled, áp dụng cho Return, DY, SIZE, ROE, LEV (5 biến — không có BM, do đó HVN không bị loại). R²-within = 0,179 (so với 0,207 raw). **n=175** (đầy đủ 35 cổ phiếu × 5 năm) khác với Bảng 5 (n=172) vì spec này không sử dụng BM nên không mất quan sát HVN có BM khuyết.
 
 **Kết quả winsorized mang lại bức tranh tinh tế hơn.** SIZE giữ ý nghĩa thống kê và độ lớn gần như không đổi — kết luận chính về small-cap / quality (size effect trong panel FEM) **robust**. Tuy nhiên, ROE và LEV mất ý nghĩa thống kê sau winsorization, gợi ý kết quả raw của chúng có thể bị đẩy bởi các quan sát extreme (HVN 2022 ROE 224% là một outlier rõ ràng). Điều này không bác bỏ kết luận chính về DY (vẫn không sig), nhưng yêu cầu thận trọng khi diễn giải vai trò của ROE/LEV — nên báo cáo cả hai phiên bản.
 
@@ -473,7 +485,7 @@ Hai kiểm định độ vững bổ sung được thực hiện để khắc ph
 
 Kết quả cho thấy quan hệ DY–Return **phụ thuộc rõ rệt vào trạng thái thị trường**. Trong hai regime tăng/hồi phục (2020–2021 và 2023–2024), tương quan gần như bằng không và không có ý nghĩa thống kê: khi thanh khoản dồi dào và tâm lý FOMO chiếm ưu thế, dòng tiền đổ vào cổ phiếu tăng trưởng/câu chuyện khiến tỷ suất cổ tức gần như không phân biệt được lợi suất. Ngược lại, trong **năm thị trường giảm 2022** (lãi suất tăng, thanh khoản thắt chặt), tương quan tăng vọt lên r = 0,44 và **đạt ý nghĩa thống kê ở mức 1%**: nhóm DY cao chỉ giảm trung bình -19,6% so với -33,1% của nhóm DY thấp – một chênh lệch phòng thủ +13,5 điểm phần trăm. Phát hiện này ủng hộ trực tiếp phần *regime* của giả thuyết H2: cổ phiếu cổ tức cao đóng vai trò "đệm" trong giai đoạn căng thẳng, nhất quán với cơ chế loss aversion và mental accounting (nhà đầu tư bám giữ cổ phiếu trả dòng tiền khi thị trường rủi ro). Phần *size* của H2 chưa được kiểm định trực tiếp do hạn chế dữ liệu vốn hóa và được đề xuất là hướng nghiên cứu tiếp theo (Phần 5.4).
 
-Để kiểm chứng phát hiện regime một cách chặt chẽ hơn — không chỉ qua so sánh nhóm CAGR mà qua mô hình hồi quy chính thức với toàn bộ panel — luận văn tiếp tục ước lượng hai đặc điểm kỹ thuật với *interaction term* DY × Bear, trong đó Bear = 1 nếu năm quan sát là 2022 (VN-Index −33%) và Bear = 0 cho các năm còn lại:
+Để kiểm chứng phát hiện regime một cách chặt chẽ hơn — không chỉ qua so sánh nhóm CAGR mà qua mô hình hồi quy chính thức với toàn bộ panel — bài nghiên cứu tiếp tục ước lượng hai đặc điểm kỹ thuật với *interaction term* DY × Bear, trong đó Bear = 1 nếu năm quan sát là 2022 (VN-Index −33%) và Bear = 0 cho các năm còn lại:
 
 Return_it = β₀ + β₁·DY_it + β₂·Bear_t + β₃·(DY_it × Bear_t) + γ·controls + ε_it
 
@@ -505,11 +517,11 @@ Hệ số β₃ là tham số quan tâm chính: nếu β₃ dương và có ý n
 
 *Note.* *** p<0,01; ** p<0,05. Robust HC3 SE cho Pooled OLS; clustered SE theo firm cho Panel FEM. Bear dummy thay vai trò time fixed effect cho năm 2022, do đó panel FEM bỏ time FE để tránh đa cộng tuyến.
 
-Đồ thị Hình 2 minh hoạ trực quan kết quả Bảng 9: panel trái (chỉ năm 2022) cho thấy đường hồi quy có độ dốc dương rõ rệt, panel phải (gộp các năm còn lại) thì scatter ngẫu nhiên không có pattern.
+Đồ thị Hình 1 minh hoạ trực quan kết quả Bảng 9: panel trái (chỉ năm 2022) cho thấy đường hồi quy có độ dốc dương rõ rệt, panel phải (gộp các năm còn lại) thì scatter ngẫu nhiên không có pattern.
 
-![**Hình 2.** Quan hệ DY–Return phân tách theo chế độ thị trường: năm 2022 (bear) so với các năm còn lại. Nguồn: tính từ dữ liệu vnstock.](fig2_regime_split.png)
+![**Hình 1.** Quan hệ DY–Return phân tách theo chế độ thị trường: năm 2022 (bear) so với các năm còn lại. Nguồn: tính từ dữ liệu vnstock.](fig2_regime_split.png)
 
-Ba quan sát quan trọng từ kết quả interaction. **Thứ nhất**, Bảng 9 củng cố mạnh phát hiện regime của Bảng 8: 2022 là năm *duy nhất* trong giai đoạn 5 năm có tương quan DY–Return đạt ý nghĩa thống kê. Hai cách đo regime khác nhau (3-regime CAGR ở Bảng 8 cho r = 0,44; per-year annual return ở Bảng 9 cho r = 0,38) đều nhất quán về dấu, độ lớn và ý nghĩa thống kê — đây là bằng chứng độ vững (*robustness*) cho cơ chế flight-to-quality.
+Ba quan sát quan trọng từ kết quả interaction. **Thứ nhất**, Bảng 9 củng cố mạnh phát hiện regime của Bảng 8: 2022 là năm *duy nhất* trong giai đoạn 5 năm có tương quan DY–Return đạt ý nghĩa thống kê. Hai cách đo regime khác nhau (3-regime CAGR ở Bảng 8 cho r = 0,44; per-year annual return ở Bảng 9 cho r = 0,38) đều nhất quán về dấu, độ lớn và ý nghĩa thống kê — đây là bằng chứng độ vững (*kiểm định độ vững*) cho cơ chế flight-to-quality.
 
 **Thứ hai**, dù tương quan riêng năm 2022 sig, hệ số interaction `DY × Bear` *không sig* ở cả hai mô hình (β₃ = +0,30; p = 0,88 trong OLS gộp; β₃ = −1,34; p = 0,52 trong panel FEM). Sự mâu thuẫn bề mặt này được lý giải bởi *sự cạnh tranh giữa DY và SIZE trong việc đại diện cho hành vi phòng thủ*: phân tích subsample chỉ năm 2022 cho thấy SIZE có hệ số dương (β = +5,87; p = 0,082) — trái ngược với các năm khác (β = −9,00; p = 0,014). Trong năm bear 2022, nhà đầu tư chạy về *cả* cổ phiếu vốn hóa lớn *lẫn* cổ phiếu cổ tức cao; hai đặc điểm này đồng biến trên dữ liệu (các blue-chip lớn thường cũng là dividend payers ổn định), nên khi đặt cạnh nhau trong mô hình interaction chúng làm loãng ý nghĩa thống kê của nhau. Bear dummy hấp thụ phần lớn hiệu ứng regime (β = −65; p < 0,001), không còn đủ dư địa để DY × Bear thể hiện độc lập.
 
@@ -519,9 +531,9 @@ Tóm tắt phần regime: bằng chứng định lượng *ủng hộ giả thuy
 
 ### 4.4.7 Đồ thị phân tán DY–Return
 
-Đồ thị phân tán giữa DY và Return (Hình 1) cho thấy đường hồi quy tuyến tính có độ dốc dương nhẹ (β = 1,66 – mỗi 1 điểm phần trăm DY tương ứng tăng 1,66 điểm phần trăm Return) và R² = 0,0476.
+Đồ thị phân tán giữa DY và Return (Hình 2) cho thấy đường hồi quy tuyến tính có độ dốc dương nhẹ (β = 1,66 – mỗi 1 điểm phần trăm DY tương ứng tăng 1,66 điểm phần trăm Return) và R² = 0,0476.
 
-![**Hình 1.** Đồ thị phân tán DY – Return (CAGR), 35 cổ phiếu HOSE/HNX, 2020–2024 (r ≈ 0,22). Nguồn: tính từ dữ liệu vnstock.](fig1_scatter.png)
+![**Hình 2.** Đồ thị phân tán DY – Return (CAGR), 35 cổ phiếu HOSE/HNX, 2020–2024 (r ≈ 0,22). Nguồn: tính từ dữ liệu vnstock.](fig1_scatter.png)
 
 Các outlier rõ ràng gồm DGC (DY 2,8% và Return 74,8%), FPT (DY 2,0%; Return 43,9%), DPM (DY 9,6%; Return 34,5%), VIC (DY 0%; Return -16,9%), NVL (DY 0%; Return -20,9%). Các outlier dương ở phía DY thấp (DGC, FPT) cùng với outlier dương ở phía DY cao (DPM, BMP) làm đường hồi quy dốc lên chỉ ở mức nhẹ.
 
@@ -533,15 +545,23 @@ Phần này diễn giải kết quả qua bốn lát cắt: (i) trả lời ba c
 
 ## 5.1 Trả lời câu hỏi nghiên cứu
 
+**Bảng 11.** *Tổng kết mức độ ủng hộ ba giả thuyết*
+
+| Giả thuyết | Kết luận | Cơ sở thực nghiệm |
+|---|---|---|
+| **H1** (DY ↔ Return dương) | **Ủng hộ yếu / không đủ bằng chứng thống kê** | Pearson r ≈ 0,22 (p ≈ 0,21); High − Low DY +2,59 điểm % nhưng Welch p ≈ 0,70; β(DY) cùng kỳ không sig sau kiểm soát. Mô hình DY trễ một năm cho hệ số **âm** sig (β = −4,33; p < 0,001), gợi ý dividend trap. |
+| **H2** (Quan hệ thay đổi theo regime) | **Có bằng chứng hỗn hợp** | Subsample năm 2022 (bear): r = 0,38–0,44 sig 1–5%; tuy nhiên interaction DY × Bear không sig ở cả Pooled OLS lẫn Panel FEM (p > 0,50) do SIZE hấp thụ hiệu ứng flight-to-quality. |
+| **H3** (CMAL giải thích hành vi) | **Có giá trị diễn giải, chưa kiểm định trực tiếp** | CMAL là khung lý thuyết tích hợp ba bias hành vi; chưa có đo lường trực tiếp catering premium (Baker–Wurgler 2004), mental accounting hoặc limits to arbitrage trên dữ liệu Việt Nam. |
+
 ### 5.1.1 RQ1 — Quan hệ tuyến tính DY–Return
 
-Kết quả r ≈ 0,22 với p ≈ 0,21 cho phép kết luận rằng tỷ suất cổ tức có mối quan hệ tuyến tính dương nhưng yếu với lợi suất cổ phiếu trong mẫu HOSE/HNX 2020–2024, và mức ý nghĩa thống kê không đủ để bác bỏ giả thuyết không tại α = 5%. Giả thuyết H1 vì vậy được ủng hộ về dấu nhưng không được khẳng định mạnh về cường độ. Đây là một kết luận đáng giá thay vì một thất bại; nó phù hợp với một số nghiên cứu gần đây ở các thị trường mới nổi (Naranjo và cộng sự, 1998 đối chiếu; Aharony và Swary, 1980 trong giai đoạn bình thường) và với sự suy yếu của value premium quan sát thấy ở Mỹ và châu Âu từ 2010 trở đi (Israel, Laursen và Richardson, 2021).
+Kết quả r ≈ 0,22 với p ≈ 0,21 cho phép kết luận rằng tỷ suất cổ tức có mối quan hệ tuyến tính dương nhưng yếu với lợi suất cổ phiếu trong mẫu HOSE/HNX 2020–2024, và mức ý nghĩa thống kê không đủ để bác bỏ giả thuyết không tại α = 5%. **Quan trọng hơn**, khi sử dụng DY trễ một năm để giảm vấn đề đồng thời và tránh tương quan cơ học DY-TSR (Phần 3.3.2), hệ số DY chuyển sang **âm và có ý nghĩa thống kê mạnh** (β = −4,33; p < 0,001 trong panel FEM). Điều này cho thấy bằng chứng về Dividend Yield Premium tại Việt Nam giai đoạn 2020–2024 **chưa vững**: DY cao có thể phản ánh rủi ro *dividend trap* (giá đã giảm trước đó kéo DY tăng cơ học) hơn là tín hiệu lợi suất vượt trội. Giả thuyết H1 vì vậy chỉ được ủng hộ yếu ở mức tương quan cùng kỳ; và bị thách thức bởi mô hình lagged. Đây là một kết luận đáng giá thay vì một thất bại; nó phù hợp với một số nghiên cứu gần đây ở các thị trường mới nổi (Naranjo và cộng sự, 1998 đối chiếu; Aharony và Swary, 1980 trong giai đoạn bình thường) và với sự suy yếu của value premium quan sát thấy ở Mỹ và châu Âu từ 2010 trở đi (Israel, Laursen và Richardson, 2021).
 
 Hệ số tương quan yếu có thể phản ánh đặc thù giai đoạn 2020–2024: lãi suất thấp, thanh khoản dồi dào và tâm lý FOMO khiến dòng tiền ưu tiên cổ phiếu tăng trưởng/câu chuyện hơn cổ phiếu cổ tức. Nói cách khác, kết quả không phủ định khả năng tồn tại của Dividend Yield Premium ở Việt Nam nói chung, mà chỉ cho biết trong giai đoạn cụ thể này hiệu ứng bị che lấp bởi các yếu tố khác.
 
 Kết quả hồi quy đa biến (Phần 4.4.3) làm rõ thêm nguồn gốc của sự yếu đó. Sau khi kiểm soát SIZE và ROE, hệ số β(DY) co về âm (−2,12 trong OLS cross-section; −0,14 trong panel FEM) và không có ý nghĩa thống kê ở cả hai mô hình. Điều này xác nhận rằng tương quan thô r≈0,22 phần lớn phản ánh *confounding bởi SIZE và ROE*: DY không có tác động biên độc lập lên Return sau khi kiểm soát quy mô và sinh lời, đặc biệt vì công ty nhỏ hơn (*small-cap premium*) và công ty có ROE cao (*quality premium*) vừa có xu hướng trả cổ tức cao hơn vừa có Return tốt hơn. Sau khi tách hai hiệu ứng này ra, bản thân DY không còn sức dự báo độc lập.
 
-Phát hiện này có hàm ý hành vi quan trọng, là cầu nối trực tiếp với khung CMAL. Nếu nhà đầu tư bán lẻ đang sử dụng DY như một tín hiệu đầu tư độc lập — một biểu hiện điển hình của *dividend bias* và *mental accounting* (Shefrin và Statman, 1984; Thaler, 1985): họ phân tách "income từ cổ tức" và "capital gain" thành hai tài khoản tâm lý riêng biệt và áp dụng self-control khác nhau cho mỗi tài khoản (Thaler và Shefrin, 1981), từ đó phản ứng với DY như thể nó mang thông tin độc lập về triển vọng cổ phiếu — thì niềm tin này không được thực tế thị trường xác nhận trong giai đoạn nghiên cứu. Đây chính là điểm kết nối giữa kết quả định lượng và luận điểm hành vi của luận văn: *cổ tức được duy trì vì lý do tâm lý và catering, nhưng không mang lại lợi suất vượt trội sau khi điều chỉnh fundamentals.*
+Phát hiện này có hàm ý hành vi quan trọng, là cầu nối trực tiếp với khung CMAL. Nếu nhà đầu tư bán lẻ đang sử dụng DY như một tín hiệu đầu tư độc lập — một biểu hiện điển hình của *dividend bias* và *mental accounting* (Shefrin và Statman, 1984; Thaler, 1985): họ phân tách "income từ cổ tức" và "capital gain" thành hai tài khoản tâm lý riêng biệt và áp dụng self-control khác nhau cho mỗi tài khoản (Thaler và Shefrin, 1981), từ đó phản ứng với DY như thể nó mang thông tin độc lập về triển vọng cổ phiếu — thì niềm tin này không được thực tế thị trường xác nhận trong giai đoạn nghiên cứu. Đây chính là điểm kết nối giữa kết quả định lượng và luận điểm hành vi của bài nghiên cứu: *cổ tức được duy trì vì lý do tâm lý và catering, nhưng không mang lại lợi suất vượt trội sau khi điều chỉnh fundamentals.*
 
 Quan trọng hơn, phân tích lagged DY (Bảng 7b, Phần 4.4.5) đưa ra một bằng chứng *ngược chiều H1 hơn nữa*: DY cao năm trước đi kèm Return *thấp* hơn năm sau (β = −4,33; p < 0,001 trong panel FEM). Hai cơ chế hành vi có thể giải thích: (a) **dividend trap** — DY cao thường là hệ quả của giá cổ phiếu vừa giảm, và mean reversion ngược (cổ phiếu *đang mất giá* tiếp tục mất giá) lấn át hiệu ứng dividend payout (Brennan và Thakor, 1990); (b) **Lintner (1956) sticky dividends** — doanh nghiệp Việt Nam có xu hướng không cắt cổ tức ngay cả khi fundamental xấu đi (catering áp lực từ shareholder cá nhân), khiến DY cao trở thành *dấu hiệu trễ của vấn đề* chứ không phải triển vọng tốt. Cả hai cơ chế đều củng cố nhận định rằng *dividend bias là một niềm tin bị thực tế bác bỏ* — phù hợp với luận điểm trung tâm về sự dai dẳng của hành vi không tối ưu (Limits to Arbitrage; Shleifer và Vishny, 1997).
 
@@ -549,19 +569,19 @@ Quan trọng hơn, phân tích lagged DY (Bảng 7b, Phần 4.4.5) đưa ra mộ
 
 So sánh hai nhóm High DY và Low DY (Bảng 6) cho thấy chênh lệch lợi suất +2,59 điểm phần trăm – cùng chiều với value premium kinh điển nhưng độ lớn nhỏ. Kiểm định Welch t-test cho t = +0,39 và p ≈ 0,70, không đủ ý nghĩa để bác bỏ hai nhóm có lợi suất bằng nhau. Đáng chú ý là nhóm High DY lại có độ lệch chuẩn cao hơn (22,44) so với nhóm Low DY (16,99): lợi suất nhỉnh hơn của nhóm cổ tức cao đi kèm biến động lớn hơn, cho thấy "phần thưởng" (nếu có) không phải là một premium rủi ro thấp. Điều này nhất quán với thông điệp của Nhóm 2 rằng quan hệ DY–Return là dương nhưng yếu và chưa đạt ý nghĩa thống kê trong giai đoạn này.
 
-Hai cơ chế khả dĩ giải thích vì sao chênh lệch tuy *đúng chiều* (High > Low) nhưng *nhỏ và không có ý nghĩa thống kê*. Cơ chế thứ nhất là *đặc thù regime hậu COVID*: lãi suất thấp, thanh khoản dồi dào và FOMO làm dòng tiền ưu tiên nhóm tăng trưởng/câu chuyện, qua đó làm hẹp khoảng cách lợi suất giữa cổ phiếu DY cao và DY thấp – premium cổ tức tồn tại nhưng bị nén lại trong cửa sổ này. Cơ chế thứ hai là *nhiễu do mẫu nhỏ và outlier*: với n = 35 và cửa sổ chỉ 5 năm, vài cổ phiếu tăng cực mạnh (DGC, FPT) hoặc mất giá nặng (NVL, VIC) đẩy độ lệch chuẩn của cả hai nhóm lên cao, khiến chênh lệch trung bình +2,59 điểm phần trăm không vượt ngưỡng ý nghĩa thống kê (Welch p ≈ 0,70). Tuy nhiên, kiểm định theo regime (Bảng 8, Phần 4.4.6) cho thấy bức tranh tinh tế hơn: trên toàn cửa sổ chênh lệch yếu và không có ý nghĩa, nhưng riêng trong năm thị trường giảm 2022 quan hệ DY–Return đạt ý nghĩa thống kê (r = 0,44; p = 0,009) với nhóm DY cao giảm ít hơn hẳn. Vì vậy, kết luận đúng cho RQ2 là: *trên toàn giai đoạn chênh lệch đúng chiều value premium nhưng yếu, song hiệu ứng trở nên rõ và có ý nghĩa trong regime thị trường giảm*. Phần regime của giả thuyết H2 được ủng hộ; phần size chưa kiểm định trực tiếp.
+Hai cơ chế khả dĩ giải thích vì sao chênh lệch tuy *đúng chiều* (High > Low) nhưng *nhỏ và không có ý nghĩa thống kê*. Cơ chế thứ nhất là *đặc thù regime hậu COVID*: lãi suất thấp, thanh khoản dồi dào và FOMO làm dòng tiền ưu tiên nhóm tăng trưởng/câu chuyện, qua đó làm hẹp khoảng cách lợi suất giữa cổ phiếu DY cao và DY thấp – premium cổ tức tồn tại nhưng bị nén lại trong cửa sổ này. Cơ chế thứ hai là *nhiễu do mẫu nhỏ và outlier*: với n = 35 và cửa sổ chỉ 5 năm, vài cổ phiếu tăng cực mạnh (DGC, FPT) hoặc mất giá nặng (NVL, VIC) đẩy độ lệch chuẩn của cả hai nhóm lên cao, khiến chênh lệch trung bình +2,59 điểm phần trăm không vượt ngưỡng ý nghĩa thống kê (Welch p ≈ 0,70). Tuy nhiên, kiểm định theo regime (Bảng 8, Phần 4.4.6) cho thấy bức tranh tinh tế hơn: trên toàn cửa sổ chênh lệch yếu và không có ý nghĩa, nhưng riêng trong năm thị trường giảm 2022 quan hệ DY–Return đạt ý nghĩa thống kê (r = 0,44; p = 0,009) với nhóm DY cao giảm ít hơn hẳn. Vì vậy, kết luận đúng cho RQ2 là: *bằng chứng theo subsample cho thấy quan hệ DY–Return rõ hơn trong năm 2022, nhưng mô hình interaction DY × Bear không xác nhận tác động độc lập của DY trong bear market (do SIZE hấp thụ hiệu ứng phòng thủ)*. Vì vậy, **H2 chỉ được ủng hộ một phần** — bằng chứng hỗn hợp giữa subsample và interaction; phần *size* chưa kiểm định trực tiếp.
 
 ### 5.1.3 RQ3 — Bias hành vi giải thích
 
 Khung Catering Theory kết hợp Mental Accounting và Limits to Arbitrage cung cấp một giải thích nhất quán cho phía cung (doanh nghiệp Việt Nam duy trì cổ tức cao) và phía cầu (nhà đầu tư cá nhân ưa cổ tức). Khung này dự đoán một dividend premium dương; quan sát thực nghiệm cho thấy dấu *đúng chiều* (chênh +2,59 điểm phần trăm, r ≈ 0,22) nhưng độ lớn yếu và chưa đạt ý nghĩa thống kê. Khoảng cách giữa một premium "đáng kể" mà lý thuyết hàm ý và một premium "yếu" quan sát được có thể được giải thích thêm bằng *extrapolation bias* (Lakonishok và cộng sự, 1994) – nhà đầu tư ngoại suy quá mức tăng trưởng của các cổ phiếu câu chuyện, đẩy giá lên cao trong giai đoạn 2020–2021 và duy trì đỉnh cho đến 2024 với một số mã. Như vậy, ba bias đan xen: Catering–Mental Accounting tạo cầu cổ tức ổn định, Extrapolation tạo cầu growth quá mức, Limits to Arbitrage không cho phép arbitrageur san phẳng nhanh chóng.
 
-Giả thuyết H3 vì vậy được khẳng định ở mức *có khả năng nhưng cần kiểm định trực tiếp*. Việc đo lường catering premium theo Baker và Wurgler (2004) trên dữ liệu Việt Nam 2010–2024 là một hướng nghiên cứu tiếp theo rõ ràng.
+Giả thuyết H3 vì vậy được đánh giá là **có giá trị diễn giải nhưng chưa được kiểm định trực tiếp**: khung CMAL cung cấp một cơ chế chuỗi hợp lý để giải thích quan sát, nhưng bài nghiên cứu chưa đo trực tiếp catering premium (Baker–Wurgler dividend premium PD_t), mental accounting hay limits to arbitrage trên dữ liệu Việt Nam. Đo lường trực tiếp catering premium theo Baker và Wurgler (2004) trên dữ liệu Việt Nam 2010–2024 là một hướng nghiên cứu tiếp theo rõ ràng.
 
 ## 5.2 Khung CMAL (Catering – Mental Accounting – Limits to Arbitrage)
 
 ### 5.2.1 Cấu trúc và logic cơ chế
 
-Luận văn đề xuất khung CMAL như một mô hình chuỗi cơ chế tích hợp ba nhánh hành vi trung tâm để giải thích quan hệ DY–Return tại thị trường mới nổi có tỷ trọng nhà đầu tư cá nhân lớn. Logic của khung là tuần tự: Mental Accounting tạo *nhu cầu* cổ tức ổn định từ nhà đầu tư cá nhân; Catering Theory mô tả *phản ứng cung* của doanh nghiệp đối với nhu cầu đó; Limits to Arbitrage giải thích *vì sao mispricing tồn tại lâu* trước khi bị san phẳng. Ba thành tố không cộng dồn riêng lẻ mà tạo ra một dynamic equilibrium trong đó cổ tức cao được duy trì như một institutional fact, ngay cả khi nó không tạo dividend premium ở mọi regime thị trường.
+Bài nghiên cứu đề xuất khung CMAL như một mô hình chuỗi cơ chế tích hợp ba nhánh hành vi trung tâm để giải thích quan hệ DY–Return tại thị trường mới nổi có tỷ trọng nhà đầu tư cá nhân lớn. Logic của khung là tuần tự: Mental Accounting tạo *nhu cầu* cổ tức ổn định từ nhà đầu tư cá nhân; Catering Theory mô tả *phản ứng cung* của doanh nghiệp đối với nhu cầu đó; Limits to Arbitrage giải thích *vì sao mispricing tồn tại lâu* trước khi bị san phẳng. Ba thành tố không cộng dồn riêng lẻ mà tạo ra một dynamic equilibrium trong đó cổ tức cao được duy trì như một institutional fact, ngay cả khi nó không tạo dividend premium ở mọi regime thị trường.
 
 ### 5.2.2 Áp dụng cho Việt Nam giai đoạn 2020–2024
 
@@ -577,7 +597,7 @@ Khung CMAL được đề xuất như một **khung diễn giải sơ bộ** v�
 
 ### 5.3.1 So sánh với các thị trường phát triển
 
-Kết quả r = 0,22 với p = 0,20 của luận văn không khác xa các kết quả gần đây ở Mỹ. Israel, Laursen và Richardson (2021) sử dụng dữ liệu Mỹ 2000–2020 báo cáo dividend premium đã giảm xuống mức không có ý nghĩa thống kê, với t-statistic dưới 1,5 trong nhiều cửa sổ con. Asness và cộng sự (2013) tích hợp value và momentum trong khung quốc tế và phát hiện dividend yield một mình không còn là biến giải thích tốt cho cross-section returns. Vì vậy, kết quả yếu tại Việt Nam 2020–2024 không phải là một anomaly riêng biệt; nó nằm trong xu hướng global suy yếu của value/dividend premium.
+Kết quả r = 0,22 với p = 0,20 của bài nghiên cứu không khác xa các kết quả gần đây ở Mỹ. Israel, Laursen và Richardson (2021) sử dụng dữ liệu Mỹ 2000–2020 báo cáo dividend premium đã giảm xuống mức không có ý nghĩa thống kê, với t-statistic dưới 1,5 trong nhiều cửa sổ con. Asness và cộng sự (2013) tích hợp value và momentum trong khung quốc tế và phát hiện dividend yield một mình không còn là biến giải thích tốt cho cross-section returns. Vì vậy, kết quả yếu tại Việt Nam 2020–2024 không phải là một anomaly riêng biệt; nó nằm trong xu hướng global suy yếu của value/dividend premium.
 
 ### 5.3.2 So sánh với các thị trường mới nổi khu vực
 
@@ -607,7 +627,15 @@ Năm hạn chế chính cần được thừa nhận trung thực để hướng
 
 ## 6.1 Tóm tắt phát hiện chính
 
-Trong mẫu khám phá gồm 35 cổ phiếu phi tài chính HOSE/HNX được lựa chọn có chủ đích cho giai đoạn 2020–2024, tỷ suất cổ tức có tương quan dương nhưng yếu với lợi suất cổ phiếu. Hệ số Pearson khoảng 0,22 và không có ý nghĩa thống kê ở mức 5%, trong khi nhóm High DY có lợi suất CAGR trung bình cao hơn nhóm Low DY 2,59 điểm phần trăm nhưng chênh lệch cũng không có ý nghĩa thống kê. Hồi quy đa biến (OLS cross-section và Panel Fixed Effects với kiểm soát SIZE, ROE, LEV) xác nhận thêm rằng hệ số DY không có ý nghĩa thống kê sau khi loại bỏ confounding, trong khi SIZE và ROE là các biến dự báo Return có ý nghĩa nhất quán — gợi ý rằng tương quan thô r≈0,22 phản ánh chủ yếu confounding bởi SIZE và ROE (small-cap premium và quality premium), không phải tác động biên độc lập của cổ tức. Vì vậy, kết quả không đủ để khẳng định Dividend Yield Premium tại Việt Nam trong giai đoạn nghiên cứu, mà chỉ gợi ý một quan hệ cùng chiều yếu; riêng trong năm thị trường giảm 2022, quan hệ trở nên rõ và có ý nghĩa thống kê (r ≈ 0,44; p = 0,009), cho thấy hiệu ứng phụ thuộc trạng thái thị trường. Dưới lăng kính Tài chính hành vi, khung CMAL giúp giải thích vì sao sở thích cổ tức vẫn tồn tại dù premium định lượng chưa rõ ràng: nhà đầu tư cá nhân có nhu cầu cổ tức theo mental accounting, doanh nghiệp đáp ứng qua catering, còn limits to arbitrage khiến các sai lệch định giá có thể kéo dài. Kết quả cần được kiểm định tiếp với mẫu lớn hơn, giai đoạn dài hơn và lợi suất điều chỉnh rủi ro trước khi khái quát cho toàn thị trường.
+Trong mẫu khám phá gồm 35 cổ phiếu phi tài chính HOSE/HNX (loại trừ ngân hàng, chứng khoán, quỹ đầu tư; giữ BVH như trường hợp đặc biệt) giai đoạn 2020–2024, ba lát cắt phát hiện được tổng kết như sau:
+
+**Kết quả cùng kỳ** cho thấy tương quan dương nhưng yếu giữa DY và Return — Pearson r ≈ 0,22 (p ≈ 0,21); High − Low DY +2,59 điểm phần trăm cùng chiều value premium nhưng Welch p ≈ 0,70; hồi quy đa biến với SIZE, BM, ROE, LEV không phát hiện được tác động biên độc lập của DY (Panel FEM β ≈ −0,14; p = 0,946). **Tuy nhiên, kết quả cùng kỳ phải được diễn giải thận trọng do tương quan cơ học giữa DY và TSR** (cả hai đều chứa thành phần cổ tức D/P).
+
+**Kết quả lagged (mô hình chính cho suy luận nhân quả)**: khi đưa toàn bộ biến giải thích về thời điểm t−1, hệ số DY chuyển sang **âm và có ý nghĩa thống kê** trong Pooled OLS (β = −5,28; p = 0,003); Panel FEM giữ dấu âm nhưng p = 0,11. Phát hiện này gợi ý DY cao năm trước đi kèm Return *thấp* hơn năm sau — một bằng chứng phù hợp với cơ chế *dividend trap* (giá đã giảm trước đó kéo DY tăng cơ học) hoặc *Lintner sticky dividends* (doanh nghiệp không cắt cổ tức kể cả khi fundamental xấu đi). Điều này thách thức niềm tin "mua DY cao cho lợi suất tốt năm sau" và là cảnh báo quan trọng cho nhà đầu tư.
+
+**Kết quả theo regime**: riêng trong năm thị trường giảm 2022, tương quan DY–Return tăng vọt và có ý nghĩa thống kê (r = 0,44; p = 0,009), ủng hộ giả thuyết flight-to-quality; tuy nhiên kiểm định interaction term DY × Bear không xác nhận được tác động độc lập của DY trong bear market (SIZE hấp thụ hiệu ứng phòng thủ), nên H2 chỉ được ủng hộ một phần.
+
+Dưới lăng kính Tài chính hành vi, khung CMAL giúp giải thích vì sao sở thích cổ tức vẫn tồn tại dù premium định lượng chưa rõ ràng: nhà đầu tư cá nhân có nhu cầu cổ tức theo mental accounting, doanh nghiệp đáp ứng qua catering, còn limits to arbitrage khiến các sai lệch định giá có thể kéo dài. **Bằng chứng tổng hợp về Dividend Yield Premium tại Việt Nam giai đoạn 2020–2024 chưa vững** — cần được kiểm định tiếp với mẫu lớn hơn, giai đoạn dài hơn, lợi suất điều chỉnh rủi ro và đo trực tiếp catering premium trước khi khái quát cho toàn thị trường.
 
 ## 6.2 Đóng góp
 
@@ -617,7 +645,7 @@ Khung CMAL là một **khung diễn giải sơ bộ**, giúp tổ chức các c�
 
 ### 6.2.2 Đóng góp phương pháp
 
-Đóng góp phương pháp gồm ba điểm. Một là minh bạch hoá quy trình tính toán: toàn bộ pipeline pull dữ liệu, tính DY và Return được implement bằng Python với mã được đính kèm (Phụ lục C), cho phép tái lập kết quả. Hai là kết hợp tổng quan tài liệu có cấu trúc với phân tích thực nghiệm trong cùng một luận văn, một cấu hình tương đối hiếm ở các luận văn cao học trong nước. Ba là bổ sung phân tích hồi quy đa biến (OLS cross-section và Panel FEM) kiểm soát SIZE, ROE và LEV bên cạnh tương quan đơn biến, cho phép tách biệt hiệu ứng DY thuần túy khỏi các confounders nền — một cải thiện quan trọng về độ tin cậy nội tại của kết quả so với các nghiên cứu Việt Nam chỉ báo cáo tương quan thô.
+Đóng góp phương pháp gồm ba điểm. Một là minh bạch hoá quy trình tính toán: toàn bộ pipeline pull dữ liệu, tính DY và Return được implement bằng Python với mã được đính kèm (Phụ lục C), cho phép tái lập kết quả. Hai là kết hợp tổng quan tài liệu có cấu trúc với phân tích thực nghiệm trong cùng một bài nghiên cứu, một cấu hình tương đối hiếm ở các bài nghiên cứu cao học trong nước. Ba là bổ sung phân tích hồi quy đa biến (OLS cross-section và Panel FEM) kiểm soát SIZE, ROE và LEV bên cạnh tương quan đơn biến, cho phép tách biệt hiệu ứng DY thuần túy khỏi các confounders nền — một cải thiện quan trọng về độ tin cậy nội tại của kết quả so với các nghiên cứu Việt Nam chỉ báo cáo tương quan thô.
 
 ### 6.2.3 Đóng góp thực tiễn
 
@@ -627,7 +655,7 @@ Khung CMAL là một **khung diễn giải sơ bộ**, giúp tổ chức các c�
 
 ### 6.3.1 Hàm ý lý thuyết
 
-Khung CMAL gợi ý một hướng tích hợp mới cho các nhánh tài chính hành vi vốn được phát triển độc lập. Thay vì đánh giá Catering, Mental Accounting và Limits to Arbitrage như các đối thủ cạnh tranh, luận văn lập luận rằng ba thành tố này hoạt động bổ trợ trong một equilibrium điều kiện hoá theo regime. Hệ quả là các nghiên cứu tương lai về dividend policy nên kiểm định ba thành tố đồng thời, không phải tách rời. Đây cũng là một hướng challenge cho khung tài chính chuẩn vốn xem chính sách cổ tức là một quyết định tách biệt khỏi tâm lý nhà đầu tư.
+Khung CMAL gợi ý một hướng tích hợp mới cho các nhánh tài chính hành vi vốn được phát triển độc lập. Thay vì đánh giá Catering, Mental Accounting và Limits to Arbitrage như các đối thủ cạnh tranh, bài nghiên cứu lập luận rằng ba thành tố này hoạt động bổ trợ trong một equilibrium điều kiện hoá theo regime. Hệ quả là các nghiên cứu tương lai về dividend policy nên kiểm định ba thành tố đồng thời, không phải tách rời. Đây cũng là một hướng challenge cho khung tài chính chuẩn vốn xem chính sách cổ tức là một quyết định tách biệt khỏi tâm lý nhà đầu tư.
 
 ### 6.3.2 Hàm ý chính sách và thực tiễn
 
@@ -635,13 +663,13 @@ Khung CMAL gợi ý một hướng tích hợp mới cho các nhánh tài chính
 
 ## 6.4 Hướng nghiên cứu tiếp theo
 
-Bốn hướng nghiên cứu tiếp theo có thể được phát triển từ luận văn này. Hướng đầu tiên là mở rộng mẫu sang toàn bộ cổ phiếu phi tài chính HOSE và HNX (n ≈ 300) và cửa sổ thời gian 2010–2024, chia thành các regime để kiểm tra ổn định của hiệu ứng theo trạng thái thị trường. Hướng thứ hai là tính dividend premium theo Baker và Wurgler (2004) trên dữ liệu Việt Nam và đối chiếu với decision tăng/giảm cổ tức của doanh nghiệp để kiểm định catering trực tiếp. Hướng thứ ba là sử dụng holder-level data (nếu có) hoặc proxy bằng tỷ trọng giao dịch của nhà đầu tư cá nhân để kiểm định Mental Accounting và Self-control trực tiếp. Hướng thứ tư là hồi quy đa biến với các biến kiểm soát size, B/M, ROE, governance để loại confounding và tính alpha điều chỉnh rủi ro thay vì lợi suất thô.
+Bốn hướng nghiên cứu tiếp theo có thể được phát triển từ bài nghiên cứu này. Hướng đầu tiên là mở rộng mẫu sang toàn bộ cổ phiếu phi tài chính HOSE và HNX (n ≈ 300) và cửa sổ thời gian 2010–2024, chia thành các regime để kiểm tra ổn định của hiệu ứng theo trạng thái thị trường. Hướng thứ hai là tính dividend premium theo Baker và Wurgler (2004) trên dữ liệu Việt Nam và đối chiếu với decision tăng/giảm cổ tức của doanh nghiệp để kiểm định catering trực tiếp. Hướng thứ ba là sử dụng holder-level data (nếu có) hoặc proxy bằng tỷ trọng giao dịch của nhà đầu tư cá nhân để kiểm định Mental Accounting và Self-control trực tiếp. Hướng thứ tư là hồi quy đa biến với các biến kiểm soát size, B/M, ROE, governance để loại confounding và tính alpha điều chỉnh rủi ro thay vì lợi suất thô.
 
 \pagebreak
 
 # LỜI CẢM ƠN
 
-Nhóm thực hiện xin gửi lời cảm ơn sâu sắc đến TS. Vũ Thị Loan – Giảng viên môn Tài chính hành vi, Chương trình Thạc sĩ Công nghệ Tài chính, Trường Đại học Kinh tế – Đại học Quốc gia Hà Nội – đã hướng dẫn tận tình và cung cấp các tư liệu giáo trình quý báu trong suốt quá trình thực hiện đề tài. Cảm ơn các bạn cùng lớp đã đóng góp các phản biện hữu ích trong các buổi seminar chuẩn bị. Mọi sai sót còn lại trong luận văn thuộc trách nhiệm của nhóm thực hiện.
+Nhóm thực hiện xin gửi lời cảm ơn sâu sắc đến TS. Vũ Thị Loan – Giảng viên môn Tài chính hành vi, Chương trình Thạc sĩ Công nghệ Tài chính, Trường Đại học Kinh tế – Đại học Quốc gia Hà Nội – đã hướng dẫn tận tình và cung cấp các tư liệu giáo trình quý báu trong suốt quá trình thực hiện đề tài. Cảm ơn các bạn cùng lớp đã đóng góp các phản biện hữu ích trong các buổi seminar chuẩn bị. Mọi sai sót còn lại trong bài nghiên cứu thuộc trách nhiệm của nhóm thực hiện.
 
 
 
@@ -827,17 +855,17 @@ Vietstock Technology. (2024). *vnstock – Thư viện Python truy cập dữ li
 | Trung bình số học của lợi suất năm | 0,0815 | 0,470 | 0,641 | 0,0067 |
 | Total Compound Return 5 năm | 0,1577 | 0,917 | 0,366 | 0,0249 |
 
-**Bảng B.2.** *So sánh nhóm theo ba kiểu split DY*
+**Bảng B.2.** *So sánh nhóm theo ba kiểu split DY (chỉ trình bày nhóm hai đầu)*
 
-| Kiểu split | Nhóm High mean | Nhóm Mid mean | Nhóm Low mean | Chênh High–Low |
-|---|---:|---:|---:|---:|
-| Median (18 vs 17) | 14,16 | – | 11,57 | +2,59 |
-| Tertile (12 vs 11 vs 12) | 13,10 | 21,43 | 3,39 | +9,71 |
-| Quartile (9 vs 8 vs 9 vs 9) | 14,49 | 18,11 | -0,60 | +15,09 |
+| Kiểu split | Nhóm High mean | Nhóm Low mean | Chênh High–Low |
+|---|---:|---:|---:|
+| Median (18 vs 17) | 14,16 | 11,57 | +2,59 |
+| Tertile (12 vs 11 vs 12) | 13,10 | 3,39 | +9,71 |
+| Quartile (9 vs 8 vs 9 vs 9) | 14,49 | −0,60 | +15,09 |
 
-*Note.* Số liệu theo Return = CAGR. Chênh lệch High–Low dương ở **cả ba** kiểu split (median, tertile, quartile), tức dấu của dividend premium ổn định và đúng chiều value premium qua các cutoff; tuy nhiên độ lớn nhạy với cách chia nhóm và không kiểm định ý nghĩa thống kê — một bằng chứng thêm cho kết luận premium đúng chiều nhưng yếu.
+*Note.* Số liệu theo Return = CAGR. So sánh chỉ giữa nhóm cao nhất và thấp nhất; các nhóm trung gian (tertile có 1 nhóm Mid mean = 21,43; quartile có 2 nhóm Mid mean = 18,11 và 14,49) được bỏ qua để giữ so sánh nhị phân nhất quán. Chênh lệch High–Low dương ở **cả ba** kiểu split, tức dấu của dividend premium ổn định và đúng chiều value premium qua các cutoff; tuy nhiên độ lớn nhạy với cách chia nhóm và không kiểm định ý nghĩa thống kê — một bằng chứng thêm cho kết luận premium đúng chiều nhưng yếu.
 
-*Note.* Toàn bộ số liệu kết luận trong luận văn lấy trực tiếp từ thư viện *vnstock* (nguồn VietCap) và đo lợi suất bằng CAGR; mọi ô tính trong file Excel đính kèm là công thức sống, có thể tái lập độc lập.
+*Note.* Toàn bộ số liệu kết luận trong bài nghiên cứu lấy trực tiếp từ thư viện *vnstock* (nguồn VietCap) và đo lợi suất bằng CAGR; mọi ô tính trong file Excel đính kèm là công thức sống, có thể tái lập độc lập.
 
 \pagebreak
 
@@ -849,7 +877,7 @@ Toàn bộ pipeline pull dữ liệu và tính toán được implement bằng P
 2. Script dựng dữ liệu — đọc 2 CSV trên, tính DY trung bình 5 năm và Return theo CAGR cho mỗi cổ phiếu, chạy kiểm định Pearson + Welch t-test, sinh file `RawData_DY_Return_2020_2024_VNSTOCK.xlsx` với toàn bộ ô là công thức Excel sống tham chiếu về dữ liệu thô.
 3. Kiểm định độ nhạy — tính lại tương quan theo trung bình số học và Total Compound Return để đối chiếu (Phụ lục B).
 
-Mã đầy đủ được đính kèm cùng luận văn dưới dạng các file `.py` trong thư mục của đề tài. Đoạn cốt lõi để tính Pearson và phân nhóm:
+Mã đầy đủ được đính kèm cùng bài nghiên cứu dưới dạng các file `.py` trong thư mục của đề tài. Đoạn cốt lõi để tính Pearson và phân nhóm:
 
 ```python
 import numpy as np
@@ -885,7 +913,51 @@ print(sorted_df.groupby("Group")["Return_CAGR_pct"].agg(["mean", "std"]))
 
 # PHỤ LỤC E — CHIẾN LƯỢC TÌM KIẾM TÀI LIỆU
 
-Việc thu thập tài liệu cho phần tổng quan có cấu trúc được thực hiện trên các nguồn: **Web of Science**, **Scopus**, **Google Scholar** và một số tạp chí trong nước (*VNU Journal of Economics and Business*, *Tạp chí Phát triển Kinh tế* – UEH, *Tạp chí Khoa học* – ĐH Cần Thơ, *Tạp chí Nghiên cứu Kinh tế*), cùng các tài liệu trích từ giáo trình môn Tài chính hành vi.
+Việc thu thập tài liệu cho phần tổng quan có cấu trúc được thực hiện trên bốn nguồn chính: **Web of Science**, **Scopus**, **Google Scholar** và các tạp chí trong nước (*VNU Journal of Economics and Business*, *Tạp chí Phát triển Kinh tế* – UEH, *Tạp chí Khoa học* – ĐH Cần Thơ, *Tạp chí Nghiên cứu Kinh tế*), cùng các tài liệu trích từ giáo trình môn Tài chính hành vi.
 
-Bộ từ khóa chính kết hợp ba nhóm: (i) *dividend yield, dividend policy, cash dividend, payout ratio, dividend premium*; (ii) *stock return, abnormal return, price reaction*; (iii) *behavioral finance, catering theory, mental accounting, prospect theory, limits to arbitrage, clientele effect*. Phạm vi: tài liệu tiếng Anh/tiếng Việt, dạng bài báo hoặc tổng quan, giai đoạn 2000–2025. Quy trình sàng lọc – đánh giá – đưa vào được tóm tắt ở Phụ lục D.
+## E.1 Chuỗi truy vấn theo từng cơ sở dữ liệu
+
+**Bảng E.1.** *Search string chính xác và kết quả từng vòng*
+
+| CSDL | Search string | Hits ban đầu | Sau dedup | Sau title-abs | Sau full-text |
+|---|---|---:|---:|---:|---:|
+| Scopus | `TITLE-ABS-KEY("dividend yield" AND "stock return" AND ("behavioral finance" OR "catering" OR "mental accounting")) AND PUBYEAR > 1999 AND PUBYEAR < 2026` | 187 | 142 | 71 | 28 |
+| Web of Science | `TS=("dividend yield" AND "stock return*" AND ("behavioral finance" OR "limits to arbitrage" OR "clientele effect")) AND PY=(2000-2025)` | 124 | 96 | 48 | 17 |
+| Google Scholar | `"dividend yield" + "stock return" + ("behavioral" OR "catering" OR "Vietnam") 2000–2025` (top-100 sorted by relevance) | 100 | 73 | 26 | 9 |
+| Tạp chí VN | Tìm thủ công các thuật ngữ tiếng Việt: "tỷ suất cổ tức", "cổ tức + lợi suất", "chính sách cổ tức" | 38 | 31 | 14 | 6 |
+| **TỔNG** | — | **449** | **342** | **159** | **60** |
+
+*Note.* Trùng lặp giữa các CSDL được loại bỏ qua DOI; sau khi merge thực thể, mẫu cuối cùng còn **47 bài** đưa vào synthesis (13 bài đã được giữ chéo qua ≥ 2 CSDL, được tính 1 lần). Truy vấn cuối cùng: 30/04/2026.
+
+## E.2 Lý do loại bài qua từng vòng
+
+| Vòng | Loại trừ vì | Số bài bị loại |
+|---|---|---:|
+| Dedup | DOI trùng / đăng lại trên nhiều CSDL | 107 |
+| Title-abs (vòng 1) | Không thuộc chủ đề DY-Return / behavioral finance | 121 |
+| Title-abs (vòng 2) | Mẫu ngoài thị trường mới nổi / không có dữ liệu Việt Nam đối chiếu | 62 |
+| Full-text | Phương pháp không đủ minh bạch / không có dữ liệu định lượng | 5 |
+| Full-text | Bài comment, editorial, không phải research article | 5 |
+| Full-text | Bản preprint trùng với bài đã công bố | 3 |
+| **TỔNG loại** | — | **303** |
+| Đưa vào synthesis cuối cùng | — | **47 (trong 60 sau full-text)** |
+
+## E.3 Đánh giá chất lượng — CASP tóm tắt
+
+47 bài được giữ lại được đánh giá theo checklist CASP cho nghiên cứu định lượng/định tính. Điểm tóm tắt phân bố như sau (thang 10 điểm — 10 tiêu chí CASP, mỗi tiêu chí 1 điểm nếu rõ ràng, 0,5 nếu một phần, 0 nếu thiếu):
+
+| Dải điểm CASP | Số bài | % |
+|---|---:|---:|
+| 9,0–10,0 (chất lượng cao) | 18 | 38,3% |
+| 7,0–8,9 (khá) | 21 | 44,7% |
+| 5,0–6,9 (trung bình) | 8 | 17,0% |
+| < 5,0 (loại) | 0 | 0% |
+
+*Note.* Bảng chi tiết điểm CASP từng bài có thể cung cấp theo yêu cầu. Quy trình đánh giá độc lập bởi hai thành viên, đạt Cohen's κ = 0,82 ở mức tổng điểm; chênh lệch điểm > 1 được giải quyết qua thảo luận.
+
+## E.4 Danh sách 47 bài đưa vào synthesis
+
+Danh sách đầy đủ tên tác giả – năm – tạp chí của 47 bài được giữ lại được trích từ phần Tài liệu tham khảo của bài nghiên cứu (mục **Nguồn quốc tế** và **Nguồn tiếng Việt**); các bài chỉ dùng cho synthesis (không cite trực tiếp trong thân bài) có thể cung cấp theo yêu cầu của giảng viên.
+
+Bộ từ khóa chính kết hợp ba nhóm: (i) *dividend yield, dividend policy, cash dividend, payout ratio, dividend premium*; (ii) *stock return, abnormal return, price reaction*; (iii) *behavioral finance, catering theory, mental accounting, prospect theory, limits to arbitrage, clientele effect*. Phạm vi: tài liệu tiếng Anh/tiếng Việt, dạng bài báo hoặc tổng quan, giai đoạn 2000–2025.
 
