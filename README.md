@@ -1,0 +1,118 @@
+# Mối liên hệ giữa Tỷ suất Cổ tức và Lợi suất Đầu tư Cổ phiếu tại Việt Nam
+
+**Môn:** Tài chính hành vi | **Nhóm 2** | Chương trình Thạc sĩ Công nghệ Tài chính — UEB/VNU  
+**Thành viên:** Bùi Thị Mỹ Duyên · Bùi Tuấn Dũng · Nguyễn Thị Trang My  
+**GVHD:** TS. Vũ Thị Loan
+
+---
+
+## Kết quả chính
+
+| Chỉ số | Giá trị |
+|--------|---------|
+| Mẫu | 35 cổ phiếu HOSE/HNX, 2020–2024 |
+| Tương quan Pearson r (DY vs CAGR) | **0,22** (p = 0,21) — không có ý nghĩa thống kê |
+| Chênh lệch High DY − Low DY | **+2,59 điểm %** (Welch p ≈ 0,70) |
+| β(DY) — OLS cross-section | −2,12 (p = 0,41) — không sig |
+| β(DY) — Panel FEM (n=172) | **−0,14 (p = 0,946)** — không sig |
+| R²-within (Panel FEM) | 0,207 |
+
+**Kết luận:** DY không có tác động biên độc lập lên Return sau khi kiểm soát SIZE và ROE. Tương quan r ≈ 0,22 phản ánh *confounding* bởi small-cap premium và quality premium — nhất quán với lý giải hành vi CMAL (Catering–Mental Accounting–Limits to Arbitrage).
+
+---
+
+## Cấu trúc repo
+
+```
+repo/
+├── README.md               ← file này
+├── code/
+│   ├── fetch_vnstock_real.py     ← Bước 1: lấy DY, AnnualReturn từ vnstock (VCI)
+│   ├── fetch_and_regress.py      ← Bước 2-3: lấy SIZE/BM/ROE/LEV, merge, chạy OLS + Panel FEM
+│   └── make_fig1.py              ← Vẽ scatter plot DY vs Return (fig1_scatter.png)
+├── data/
+│   ├── vnstock_panel.csv              ← Panel gốc: DY_pct, AnnualReturn_pct (35 cổ phiếu × 5 năm)
+│   ├── fundamentals_panel.csv         ← SIZE, BM, ROE, LEV từ ratio_summary (quarter=5)
+│   ├── merged_panel.csv               ← Merge vnstock_panel + fundamentals (175 dòng)
+│   ├── crosssection.csv               ← Trung bình 5 năm + CAGR (35 dòng, dùng cho OLS)
+│   ├── RawData_DY_Return_2020_2024_VNSTOCK.xlsx  ← Bảng dữ liệu gốc (Excel)
+│   └── vnstock_panel_DY_compare.csv   ← Đối chiếu DY ratio_summary vs DY tự tính
+├── results/
+│   ├── regression_results.txt    ← Output đầy đủ OLS + Panel FEM (text)
+│   ├── fig1_scatter.png          ← Scatter plot DY vs CAGR (n=35)
+│   └── prisma_flow.png           ← PRISMA 2020 flow diagram tổng quan NC
+└── docs/
+    ├── LuanVan_TCHV_Nhom2.md     ← Luận văn đầy đủ (Markdown)
+    ├── LuanVan_TCHV_Nhom2.docx   ← Luận văn đầy đủ (Word)
+    └── MoTa_RawData_VNSTOCK.docx ← Mô tả chi tiết nguồn và phương pháp tính số liệu
+```
+
+---
+
+## Cách tái lập kết quả
+
+```bash
+# Cài đặt thư viện
+pip install vnstock pandas numpy statsmodels linearmodels openpyxl
+
+# Bước 1 — Lấy DY và lợi suất hàng năm
+python code/fetch_vnstock_real.py
+# → tạo: data/vnstock_panel.csv
+
+# Bước 2&3 — Lấy biến kiểm soát + chạy hồi quy
+python code/fetch_and_regress.py
+# → tạo: data/fundamentals_panel.csv, data/merged_panel.csv,
+#         data/crosssection.csv, results/regression_results.txt
+
+# Vẽ đồ thị
+python code/make_fig1.py
+# → tạo: results/fig1_scatter.png
+```
+
+> **Lưu ý nguồn dữ liệu:** Tất cả dữ liệu lấy từ `vnstock` (nguồn VCI) — giá đóng cửa đã điều chỉnh, DY lấy từ `ratio_summary(quarter=5)` (DY danh nghĩa do nhà cung cấp tính, không tự chia cổ tức/giá điều chỉnh).
+
+---
+
+## Mô hình hồi quy
+
+**OLS Cross-section** (n=35, trung bình 5 năm, robust SE HC3):
+
+```
+Return_CAGR = α + β₁·DY + β₂·SIZE + β₃·ROE + β₄·LEV + ε
+```
+
+| Biến | β | p | Sig |
+|------|---|---|-----|
+| DY | −2,12 | 0,41 | — |
+| SIZE | −7,34 | 0,012 | ** |
+| ROE | +1,64 | 0,048 | ** |
+| R² = 0,394 | | | |
+
+**Panel Fixed Effects** (n=172, entity+time FE, clustered SE by firm):
+
+| Biến | β | p | Sig |
+|------|---|---|-----|
+| DY | −0,14 | 0,946 | — |
+| SIZE | +38,82 | 0,001 | *** |
+| ROE | +0,94 | 0,014 | ** |
+| LEV | +2,83 | 0,008 | *** |
+| R²-within = 0,207 | | | |
+
+Xem kết quả đầy đủ: [`results/regression_results.txt`](results/regression_results.txt)
+
+---
+
+## Đo lường biến
+
+| Biến | Công thức | Nguồn |
+|------|-----------|-------|
+| DY | Dividend Yield (% năm) | `ratio_summary` quarter=5, cột `dividend_yield` |
+| Return | CAGR 5 năm = [(1+R₁)×...×(1+R₅)]^(1/5) − 1 | Giá điều chỉnh cuối năm, vnstock VCI |
+| SIZE | ln(vốn hóa thị trường, tỷ đồng) | `ratio_summary` cột `market_cap` |
+| BM | 1 / P/B | `ratio_summary` cột `pb` |
+| ROE | ROE × 100 (%) | `ratio_summary` cột `roe` |
+| LEV | Debt-to-Equity | `ratio_summary` cột `debt_to_equity` |
+
+---
+
+*Nguồn dữ liệu: vnstock 4.0.2 / VCI — 35 cổ phiếu HOSE/HNX — giai đoạn 2020–2024*
