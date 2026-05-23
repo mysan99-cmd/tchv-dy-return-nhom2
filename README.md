@@ -77,7 +77,24 @@
 
 > File gốc đầy đủ: [`results/regression_results.txt`](results/regression_results.txt)
 
-### Mô hình mở rộng — Interaction DY × Bear (2022)
+### Mô hình mở rộng #1 — Lagged DY (DY năm trước → Return năm sau)
+
+Phát hiện **NGƯỢC CHIỀU H1**: DY cao năm trước đi kèm Return *thấp* hơn năm sau.
+
+| Mô hình | β(DY_{t-1}) | p | Sig |
+|---------|-------------|---|-----|
+| Pooled OLS (n=140, HC3) | **−3,73** | **0,011** | ** |
+| **Panel FEM entity+time FE** (n=140) | **−4,33** | **<0,0001** | *** |
+
+**Hai giải thích hành vi:**
+- **Dividend trap** — DY cao thường là hệ quả giá đã giảm (P↓ → DY↑); cổ phiếu *đang mất giá* tiếp tục mất giá năm sau
+- **Lintner sticky dividends** — DN không cắt cổ tức kể cả khi fundamental xấu đi, nên DY cao là *dấu hiệu trễ của vấn đề*
+
+→ Cảnh báo nhà đầu tư: niềm tin "mua DY cao cho lợi suất tốt năm sau" là một *dividend bias bị thực tế bác bỏ*.
+
+> File đầy đủ: [`results/robustness_extra.txt`](results/robustness_extra.txt)
+
+### Mô hình mở rộng #2 — Interaction DY × Bear (2022)
 
 Kiểm định giả thuyết **flight-to-quality**: trong năm bear, DY có sig hơn không?
 

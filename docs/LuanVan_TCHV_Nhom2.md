@@ -186,7 +186,7 @@ Mẫu định lượng gồm 35 cổ phiếu phi tài chính niêm yết tại H
 
 3. **Vốn hoá lớn đến trung bình.** Tiêu chí này đảm bảo thanh khoản đủ để giá cổ phiếu phản ánh kỳ vọng thị trường và giảm rủi ro thin trading bias.
 
-4. **Đa dạng ngành.** Mẫu phân bổ đều qua 14 nhóm ngành (thép, bất động sản, năng lượng, bán lẻ, hàng tiêu dùng, công nghệ, cảng biển, hoá chất, tiện ích, cao su, dược phẩm, xây dựng, hàng không, vật liệu xây dựng) với không nhóm nào chiếm quá 5/35 cổ phiếu (14%) để tránh sector bias.
+4. **Đa dạng ngành.** Mẫu phân bổ qua 22 ngành cấp 2 (thép, bất động sản, năng lượng, bán lẻ, hàng tiêu dùng, công nghệ, cảng biển, hoá chất, tiện ích, cao su, phân bón, xây dựng, hàng không, vật liệu xây dựng, bảo hiểm, đồ uống, nhựa, điện, dầu khí, tập đoàn đa ngành...), gộp thành khoảng 10 nhóm cấp 1 (consumer, energy, materials, industrials, real estate, technology, utilities, transportation, financials/bảo hiểm, tập đoàn đa ngành); không nhóm cấp 2 nào chiếm quá 3/35 cổ phiếu (8,6%) để tránh sector bias.
 
 5. **Phân tán DY.** Mẫu cố ý bao gồm cả cổ phiếu DY cao (DPM 9,6%, BMP 7,9%, VCS 7,1%, NT2 6,9%) và cổ phiếu DY=0% trong cả giai đoạn (VIC, VJC, HVN, NVL, DXG, KDH) để đảm bảo độ phân tán cần thiết cho Pearson correlation có ý nghĩa.
 
@@ -355,6 +355,8 @@ Kết luận thống kê là H1 chỉ được ủng hộ rất yếu. Đây là
 
 Hệ số tương quan Pearson r ≈ 0,22 là thước đo *unconditional*: nó không phân biệt được phần DY thực sự dự báo Return với phần DY chỉ phản ánh các yếu tố nền — quy mô, sinh lời, đòn bẩy — vốn ảnh hưởng đồng thời đến cả DY lẫn Return. Để kiểm tra xem hệ số DY có còn có ý nghĩa thống kê sau khi kiểm soát các biến nền không, luận văn ước lượng hai mô hình hồi quy (phương pháp mô tả ở Phần 3.3.4).
 
+Trước khi báo cáo kết quả, hai chẩn đoán đa cộng tuyến được thực hiện trên năm biến giải thích. Ma trận tương quan Pearson cho thấy phần lớn các cặp biến tương quan thấp đến trung bình (|r| < 0,5), ngoại trừ cặp **ROE và LEV với r = −0,919 trên panel n=172 (−0,819 trên cross-section n=35)** — phản ánh tổng nhận diện tài chính: doanh nghiệp ROE cao thường có đòn bẩy thấp và ngược lại. Hệ số phóng đại phương sai (Variance Inflation Factor) tương ứng là VIF(ROE) = 8,53 và VIF(LEV) = 8,09 trên panel (5,70 và 5,01 trên cross-section); cả hai dưới ngưỡng 10 thường được dùng làm dấu hiệu đa cộng tuyến nghiêm trọng (Hair và cộng sự, 2010), nhưng đủ cao để cần khai báo. Để kiểm tra độ vững của kết luận, đặc tả không có LEV cũng được ước lượng (kết quả ở chú thích Bảng 5); kết luận chính về DY không thay đổi nên hai biến được giữ trong mô hình chính nhằm nhất quán với literature (Nazir và cộng sự, 2010). Các cặp biến còn lại (đặc biệt DY với các biến kiểm soát) có |r| < 0,30 và VIF < 2, an toàn.
+
 **Mô hình cross-section OLS** (n=35, biến bình quân 5 năm, robust SE theo White HC3):
 
 - Model 1 (baseline): Return_i = α + β₁·DY_i + ε_i
@@ -392,7 +394,7 @@ Return_it = α_i + β₁·DY_it + β₂·SIZE_it + β₃·BM_it + β₄·ROE_it 
 
 *Note.* *** p<0,01; ** p<0,05. Entity effects + time effects. Clustered standard errors theo firm.
 
-Hai phát hiện quan trọng xuất hiện từ so sánh ba mô hình. **Thứ nhất**, mối tương quan dương giữa DY và Return trong hồi quy đơn biến biến mất khi kiểm soát đồng thời SIZE và ROE — cho thấy DY không có **tác động biên độc lập** (*incremental explanatory power*) lên Return sau khi đã tính đến quy mô và khả năng sinh lời của doanh nghiệp (β(DY) chuyển từ +1,66 sang −2,12 trong OLS; −0,14 trong panel FEM; cả hai đều p > 0,40). DY tương quan với SIZE (công ty nhỏ hơn có xu hướng trả cổ tức cao hơn tương đối) và ROE (công ty sinh lời tốt có khả năng chi cổ tức cao hơn) — khi hai biến này đã có mặt trong mô hình, phần biến thiên Return còn lại mà DY có thể giải thích thêm không còn có ý nghĩa thống kê.
+Hai phát hiện quan trọng xuất hiện từ so sánh ba mô hình. **Thứ nhất**, mối tương quan dương giữa DY và Return trong hồi quy đơn biến biến mất khi kiểm soát đồng thời SIZE và ROE — không phát hiện được **tác động biên độc lập** (*incremental explanatory power*) đủ mạnh để bác bỏ giả thuyết không (β(DY) chuyển từ +1,66 sang −2,12 trong OLS; −0,14 trong panel FEM; cả hai đều p > 0,40). Lưu ý quan trọng về *statistical power*: với n = 35 cross-section, kiểm định chỉ đủ power 80% để phát hiện r ≥ 0,46 (Cohen, 1988); khoảng tin cậy 95% của β(DY) trong OLS trải dài từ −7,2 đến +3,0, chưa đủ chính xác để khẳng định *thiếu vắng* hiệu ứng — kết luận phù hợp là "chưa phát hiện được" thay vì "không tồn tại". DY tương quan với SIZE (công ty nhỏ hơn có xu hướng trả cổ tức cao hơn tương đối) và ROE (công ty sinh lời tốt có khả năng chi cổ tức cao hơn) — khi hai biến này đã có mặt trong mô hình, phần biến thiên Return còn lại mà DY có thể giải thích thêm không còn có ý nghĩa thống kê.
 
 **Thứ hai**, SIZE và ROE là các biến có ý nghĩa thống kê nhất quán. Trong cross-section, công ty có vốn hóa nhỏ hơn (SIZE thấp) có CAGR cao hơn (β=−7,34; p=0,012), nhất quán với *small-cap premium*; ROE cao đi cùng Return cao (β=1,64; p=0,048), nhất quán với *quality premium* — lưu ý mối quan hệ này là *association*, không kết luận nhân quả do ROE có thể endogenous với Return. Đáng lưu ý, **chiều tác động của SIZE thay đổi giữa hai mô hình**: âm trong cross-section (β=−7,34) nhưng dương trong panel FEM (β=38,82). Đây không phải mâu thuẫn mà phản ánh sự khác biệt giữa *between-firm variation* và *within-firm variation*: trong cross-section, công ty nhỏ hơn *trung bình* có Return cao hơn; trong panel FEM, entity FE loại bỏ biến thiên giữa các công ty, nên hệ số SIZE dương phản ánh tác động *trong từng năm* — khi vốn hóa một công ty tăng, Return năm đó cũng cao, điều này có thể phản ánh một phần *reverse causality* (Return cao → market cap tăng → SIZE tăng). Nghiên cứu tương lai nên dùng SIZE đầu kỳ (lagged) để tách biệt chiều nhân quả. Sự khác biệt về ý nghĩa của LEV giữa cross-section (p=0,50) và panel FEM (β=2,83; p=0,008***) gợi ý tác động đòn bẩy là *time-varying*: khi một công ty tăng đòn bẩy trong một năm cụ thể, Return năm đó có xu hướng cao hơn — một kết quả thú vị cần được kiểm định thêm. R²-within = 0,207 đo lường phần biến thiên Return *trong từng cổ phiếu theo thời gian* (within-variation) được giải thích sau khi khử entity và time FE — khác với R² OLS thông thường; mức này hợp lý cho panel asset pricing với cỡ mẫu và cửa sổ thời gian giới hạn.
 
@@ -426,6 +428,35 @@ Hai phương án đo Return thay thế đã được thử nghiệm để kiểm
 
 Hai quan sát từ bảng. Thứ nhất, dấu của r giữ dương trong cả ba cách đo, hỗ trợ độ ổn định định tính của kết quả H1. Thứ hai, cường độ và ý nghĩa p thay đổi đáng kể tuỳ phương pháp: CAGR và Total Compound Return (đều thuộc họ lợi suất kép, phản ánh tăng trưởng tài sản thực) cho r ≈ 0,16–0,22 và chênh nhóm dương (High > Low) đúng chiều value premium; trong khi trung bình số học – vốn bị thổi phồng bởi các năm biến động cực mạnh – cho hệ số gần như bằng không. Vì lý do phương pháp luận (đo lường holding period đa kỳ), luận văn chọn CAGR làm baseline; sự không đồng nhất giữa các cách đo cho thấy độ lớn của hiệu ứng còn nhạy với phương pháp – một bằng chứng thêm cho việc H1 chỉ được ủng hộ yếu.
 
+Hai kiểm định độ vững bổ sung được thực hiện để khắc phục các quan ngại còn lại: (i) **winsorization 5/95%** để kiểm tra ảnh hưởng outlier (DGC 2021 +262%, NKG 2021 +210%, HSG 2020 +198%), và (ii) **mô hình lagged DY** để xử lý chiều nhân quả (DY và Return cùng thời điểm khó tách điều gì gây điều gì).
+
+**Bảng 7b.** *Hồi quy với DY trễ một năm (DY_{t-1} → Return_t)*
+
+| Biến | Pooled OLS (n=140) | Panel FEM entity+time FE (n=140) |
+|---|---:|---:|
+| DY_{t-1} | **−3,73 (p=0,011)**\*\* | **−4,33 (p<0,0001)**\*\*\* |
+| SIZE_{t-1} | −8,90 (p=0,024)** | −43,35 (p=0,122) |
+| ROE_{t-1} | −0,03 (p=0,947) | −0,26 (p=0,053)* |
+| LEV_{t-1} | −0,74 (p=0,876) | −1,35 (p=0,010)*** |
+| R² (Pooled) / R²-within (FEM) | 0,093 | 0,274 |
+
+*Note.* *** p<0,01; ** p<0,05; * p<0,10. Robust HC3 SE cho Pooled OLS; clustered SE theo firm cho Panel FEM. Mất 32 quan sát so với baseline n=172: 35 do lagging (năm đầu 2020) và 3 do HVN missing.
+
+**Kết quả ngược chiều H1 ở DY trễ.** Trong khi mô hình đồng thời (Bảng 5) cho β(DY) gần 0 và không sig, **mô hình lagged cho hệ số âm có ý nghĩa thống kê mạnh** trên cả hai đặc điểm kỹ thuật (Pooled OLS: −3,73; p = 0,011; Panel FEM: −4,33; p < 0,001). Diễn giải: doanh nghiệp có DY cao trong năm trước có xu hướng cho lợi suất *thấp hơn* trong năm sau. Hai giải thích cạnh tranh: (a) **dividend trap** — DY cao có thể là kết quả của giá cổ phiếu vừa giảm mạnh (cổ tức danh nghĩa giữ nguyên, P giảm → DY tăng), và cổ phiếu *đang mất giá* tiếp tục mất giá năm sau (mean reversion ngược); (b) **Lintner (1956) sticky dividends** — doanh nghiệp không cắt cổ tức ngay cả khi fundamental xấu đi, nên DY cao có thể là dấu hiệu trễ của vấn đề chứ không phải triển vọng tốt. Phát hiện này quan trọng cho lý giải hành vi (Phần 5.2): nó cảnh báo rằng *niềm tin "mua cổ phiếu DY cao cho lợi suất tốt năm sau" có thể là một dividend bias bị thực tế bác bỏ*. Lưu ý độ vững: kết quả này phụ thuộc vào ổn định của relationship qua các năm; với chỉ 4 năm lag (2021–2024), cần kiểm định lại trên cửa sổ dài hơn để khẳng định.
+
+**Bảng 7c.** *Winsorized 5/95% — Panel FEM (n=175)*
+
+| Biến | β (winsorized) | p | So với raw (Bảng 5) |
+|---|---:|---:|---|
+| DY | +1,17 | 0,623 | −0,14 (p=0,946) → không sig cả hai |
+| SIZE | +38,27 | 0,023** | +38,82 (p<0,001)*** — vững |
+| ROE | +0,54 | 0,335 | +0,94 (p=0,014)** — mất sig |
+| LEV | −2,66 | 0,746 | +2,83 (p=0,008)*** — mất sig |
+
+*Note.* Winsorization 5/95% ở cấp panel pooled, áp dụng cho Return, DY, SIZE, ROE, LEV. R²-within = 0,179 (so với 0,207 raw).
+
+**Kết quả winsorized mang lại bức tranh tinh tế hơn.** SIZE giữ ý nghĩa thống kê và độ lớn gần như không đổi — kết luận chính về small-cap / quality (size effect trong panel FEM) **robust**. Tuy nhiên, ROE và LEV mất ý nghĩa thống kê sau winsorization, gợi ý kết quả raw của chúng có thể bị đẩy bởi các quan sát extreme (HVN 2022 ROE 224% là một outlier rõ ràng). Điều này không bác bỏ kết luận chính về DY (vẫn không sig), nhưng yêu cầu thận trọng khi diễn giải vai trò của ROE/LEV — nên báo cáo cả hai phiên bản.
+
 ### 4.4.6 Kiểm định độ nhạy theo trạng thái thị trường (regime)
 
 Để kiểm tra liệu quan hệ DY–Return có phụ thuộc trạng thái thị trường (regime) hay không, giai đoạn 2020–2024 được chia thành ba regime đặc trưng và tính lại tương quan cũng như chênh lệch nhóm trong từng regime (cách chia nhóm High/Low DY giữ nguyên theo DY bình quân 5 năm để bảo đảm so sánh nhất quán; Return của mỗi regime đo bằng CAGR trong các năm thuộc regime đó).
@@ -458,7 +489,7 @@ Hệ số β₃ là tham số quan tâm chính: nếu β₃ dương và có ý n
 | 2023 | −0,03 | 0,851 | 34 | — |
 | 2024 | +0,21 | 0,230 | 34 | — |
 
-*Note.* ** p<0,05. Một quan sát thiếu năm 2022–2024 do mã VCG khuyết dữ liệu DY ở một số năm.
+*Note.* ** p<0,05. Một quan sát thiếu ba năm 2022–2024 do mã HVN (Vietnam Airlines) có vốn chủ sở hữu âm sau đại dịch COVID-19, dẫn đến P/B không xác định và do đó BM (= 1/PB) bị missing. Đây là dạng *missing not at random* (NMAR) liên quan đến distress, được khai báo minh bạch để bảo đảm tính tái lập.
 
 **Bảng 10.** *Hồi quy interaction DY × Bear (biến phụ thuộc: Annual Return, n=172)*
 
@@ -510,7 +541,9 @@ Hệ số tương quan yếu có thể phản ánh đặc thù giai đoạn 2020
 
 Kết quả hồi quy đa biến (Phần 4.4.3) làm rõ thêm nguồn gốc của sự yếu đó. Sau khi kiểm soát SIZE và ROE, hệ số β(DY) co về âm (−2,12 trong OLS cross-section; −0,14 trong panel FEM) và không có ý nghĩa thống kê ở cả hai mô hình. Điều này xác nhận rằng tương quan thô r≈0,22 phần lớn phản ánh *confounding bởi SIZE và ROE*: DY không có tác động biên độc lập lên Return sau khi kiểm soát quy mô và sinh lời, đặc biệt vì công ty nhỏ hơn (*small-cap premium*) và công ty có ROE cao (*quality premium*) vừa có xu hướng trả cổ tức cao hơn vừa có Return tốt hơn. Sau khi tách hai hiệu ứng này ra, bản thân DY không còn sức dự báo độc lập.
 
-Phát hiện này có hàm ý hành vi quan trọng, là cầu nối trực tiếp với khung CMAL. Nếu nhà đầu tư bán lẻ đang sử dụng DY như một tín hiệu đầu tư độc lập — một biểu hiện điển hình của *dividend bias* và *mental accounting* (Thaler, 1985): họ phân tách "income từ cổ tức" và "capital gain" thành hai tài khoản tâm lý riêng biệt, từ đó phản ứng với DY như thể nó mang thông tin độc lập về triển vọng cổ phiếu — thì niềm tin này không được thực tế thị trường xác nhận trong giai đoạn nghiên cứu. Đây chính là điểm kết nối giữa kết quả định lượng và luận điểm hành vi của luận văn: *cổ tức được duy trì vì lý do tâm lý và catering, nhưng không mang lại lợi suất vượt trội sau khi điều chỉnh fundamentals.*
+Phát hiện này có hàm ý hành vi quan trọng, là cầu nối trực tiếp với khung CMAL. Nếu nhà đầu tư bán lẻ đang sử dụng DY như một tín hiệu đầu tư độc lập — một biểu hiện điển hình của *dividend bias* và *mental accounting* (Shefrin và Statman, 1984; Thaler, 1985): họ phân tách "income từ cổ tức" và "capital gain" thành hai tài khoản tâm lý riêng biệt và áp dụng self-control khác nhau cho mỗi tài khoản (Thaler và Shefrin, 1981), từ đó phản ứng với DY như thể nó mang thông tin độc lập về triển vọng cổ phiếu — thì niềm tin này không được thực tế thị trường xác nhận trong giai đoạn nghiên cứu. Đây chính là điểm kết nối giữa kết quả định lượng và luận điểm hành vi của luận văn: *cổ tức được duy trì vì lý do tâm lý và catering, nhưng không mang lại lợi suất vượt trội sau khi điều chỉnh fundamentals.*
+
+Quan trọng hơn, phân tích lagged DY (Bảng 7b, Phần 4.4.5) đưa ra một bằng chứng *ngược chiều H1 hơn nữa*: DY cao năm trước đi kèm Return *thấp* hơn năm sau (β = −4,33; p < 0,001 trong panel FEM). Hai cơ chế hành vi có thể giải thích: (a) **dividend trap** — DY cao thường là hệ quả của giá cổ phiếu vừa giảm, và mean reversion ngược (cổ phiếu *đang mất giá* tiếp tục mất giá) lấn át hiệu ứng dividend payout (Brennan và Thakor, 1990); (b) **Lintner (1956) sticky dividends** — doanh nghiệp Việt Nam có xu hướng không cắt cổ tức ngay cả khi fundamental xấu đi (catering áp lực từ shareholder cá nhân), khiến DY cao trở thành *dấu hiệu trễ của vấn đề* chứ không phải triển vọng tốt. Cả hai cơ chế đều củng cố nhận định rằng *dividend bias là một niềm tin bị thực tế bác bỏ* — phù hợp với luận điểm trung tâm về sự dai dẳng của hành vi không tối ưu (Limits to Arbitrage; Shleifer và Vishny, 1997).
 
 ### 5.1.2 RQ2 — Khác biệt giữa các nhóm
 
@@ -630,6 +663,8 @@ Barber, B. M., & Odean, T. (2000). Trading is hazardous to your wealth: The comm
 
 Bhattacharya, S. (1979). Imperfect information, dividend policy, and "the bird in the hand" fallacy. *Bell Journal of Economics*, 10(1), 259–270.
 
+Brennan, M. J., & Thakor, A. V. (1990). Shareholder preferences and dividend policy. *Journal of Finance*, 45(4), 993–1018.
+
 Black, F. (1976). The dividend puzzle. *Journal of Portfolio Management*, 2(2), 5–8.
 
 Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. *Qualitative Research in Psychology*, 3(2), 77–101.
@@ -646,6 +681,8 @@ DeAngelo, H., DeAngelo, L., & Stulz, R. M. (2006). Dividend policy and the earne
 
 Fama, E. F. (1970). Efficient capital markets: A review of theory and empirical work. *Journal of Finance*, 25(2), 383–417.
 
+Fama, E. F., & French, K. R. (1988). Dividend yields and expected stock returns. *Journal of Financial Economics*, 22(1), 3–25.
+
 Fama, E. F., & French, K. R. (1992). The cross-section of expected stock returns. *Journal of Finance*, 47(2), 427–465.
 
 Fama, E. F., & French, K. R. (1993). Common risk factors in the returns on stocks and bonds. *Journal of Financial Economics*, 33(1), 3–56.
@@ -653,6 +690,8 @@ Fama, E. F., & French, K. R. (1993). Common risk factors in the returns on stock
 Fama, E. F., & French, K. R. (1996). Multifactor explanations of asset pricing anomalies. *Journal of Finance*, 51(1), 55–84.
 
 Frank, M., & Jagannathan, R. (1998). Why do stock prices drop by less than the value of the dividend? Evidence from a country without taxes. *Journal of Financial Economics*, 47(2), 161–188.
+
+Hair, J. F., Black, W. C., Babin, B. J., & Anderson, R. E. (2010). *Multivariate data analysis* (7th ed.). Upper Saddle River, NJ: Pearson Prentice Hall.
 
 Hoberg, G., & Prabhala, N. R. (2009). Disappearing dividends, catering, and risk. *Review of Financial Studies*, 22(1), 79–116.
 
