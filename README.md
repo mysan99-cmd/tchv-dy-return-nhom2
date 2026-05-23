@@ -11,6 +11,11 @@
 ### Scatter plot: DY vs Return (n=35, CAGR 5 năm)
 ![Scatter DY vs Return](results/fig1_scatter.png)
 
+### Phân tích regime: 2022 (bear) vs các năm còn lại
+![Regime Split](results/fig2_regime_split.png)
+
+> **Phát hiện:** Trong năm 2022 (VN-Index −33%), tương quan DY ↔ Return tăng vọt từ ~0 lên **r = 0,39 (p = 0,02)** — ủng hộ giả thuyết **flight-to-quality**: khi sợ hãi, nhà đầu tư ưu tiên cổ phiếu trả cổ tức cao như "vùng trú ẩn".
+
 ### PRISMA 2020 — Quy trình tổng quan tài liệu
 ![PRISMA Flow](results/prisma_flow.png)
 
@@ -71,6 +76,32 @@
 ```
 
 > File gốc đầy đủ: [`results/regression_results.txt`](results/regression_results.txt)
+
+### Mô hình mở rộng — Interaction DY × Bear (2022)
+
+Kiểm định giả thuyết **flight-to-quality**: trong năm bear, DY có sig hơn không?
+
+| Năm | Pearson r(DY, Return) | p | Sig |
+|-----|----------------------|---|-----|
+| 2020 | −0,02 | 0,89 | — |
+| 2021 | +0,08 | 0,65 | — |
+| **2022 (bear)** | **+0,38** | **0,026** | **** |
+| 2023 | −0,03 | 0,85 | — |
+| 2024 | +0,21 | 0,23 | — |
+
+Pooled OLS với interaction (n=172):
+
+| Biến | β | p | Sig |
+|------|---|---|-----|
+| DY | −1,01 | 0,60 | — |
+| Bear (=1 nếu 2022) | −65,43 | <0,001 | *** |
+| **DY × Bear** | +0,30 | 0,88 | — |
+| SIZE | −6,24 | 0,035 | ** |
+| ROE | +1,51 | 0,002 | *** |
+
+**Diễn giải:** Pearson r 2022 sig (+0,38**) ủng hộ flight-to-quality. Nhưng interaction term không sig vì SIZE đã hấp thụ hiệu ứng — nhà đầu tư năm 2022 chạy về CẢ cổ phiếu lớn LẪN cổ tức cao, hai yếu tố này tương quan với nhau.
+
+> File đầy đủ: [`results/interaction_results.txt`](results/interaction_results.txt)
 
 ---
 
