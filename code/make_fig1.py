@@ -32,7 +32,7 @@ for tk in ["DGC", "FPT", "DPM", "BMP", "VIC", "NVL", "VNM", "SAB"]:
 ax.axhline(0, color="#999999", linewidth=0.7, linestyle="--")
 ax.set_xlabel("Tỷ suất cổ tức bình quân DY (%)", fontsize=11)
 ax.set_ylabel("Lợi suất kép bình quân năm — CAGR (%)", fontsize=11)
-ax.set_title("Hình 1. Phân tán Tỷ suất cổ tức – Lợi suất 35 cổ phiếu HOSE/HNX, 2020–2024",
+ax.set_title("Phân tán Tỷ suất cổ tức – Lợi suất 35 cổ phiếu HOSE/HNX, 2020–2024",
              fontsize=11, fontweight="bold")
 ax.legend(fontsize=9, loc="upper left", frameon=False)
 ax.grid(True, color="#e6e6e6", linewidth=0.6)
