@@ -320,6 +320,16 @@ Bảy case study cho thấy rõ một thông điệp: phân loại doanh nghiệ
 
 ## 4.4 Phân tích định lượng 35 cổ phiếu
 
+Phần này trình bày bằng chứng định lượng về quan hệ DY–Return qua **năm cấp độ chặt chẽ tăng dần**, theo trình tự chuẩn của literature về dividend yield premium (Aharony và Swary, 1980; Naranjo và cộng sự, 1998; Fama và French, 1988; Nazir và cộng sự, 2010). Mỗi cấp độ trả lời một câu hỏi khác nhau và bổ trợ — không thay thế — cho các cấp độ khác:
+
+1. **Tương quan thô** (Pearson r, n=35; Phần 4.4.2): có quan hệ tuyến tính nào không, không kiểm soát biến khác.
+2. **So sánh nhóm** (Welch t-test; Phần 4.4.4): nhóm High DY có vượt nhóm Low DY về lợi suất không.
+3. **Hồi quy đa biến cross-section** (OLS n=35, robust HC3 SE; Phần 4.4.3): tách *between-firm variation* — các DN có DY khác nhau có Return khác nhau ra sao sau khi kiểm soát SIZE, BM, ROE, LEV.
+4. **Hồi quy panel cố định** (Panel FEM n=172, entity + time FE, clustered SE; Phần 4.4.3): tách *within-firm variation* — khi DY của một DN thay đổi qua các năm, Return có thay đổi tương ứng không.
+5. **Hồi quy interaction** (DY × Bear với Pooled OLS và Panel FEM, n=172; Phần 4.4.6): kiểm định moderating effect — quan hệ DY–Return có phụ thuộc trạng thái thị trường không.
+
+Bổ sung hai kiểm định độ vững: phân tích robustness với ba cách đo Return khác nhau (CAGR, trung bình số học, total compound return; Phần 4.4.5) và phân tích subsample theo regime (Phần 4.4.6). Cách tiếp cận đa cấp này nhằm khắc phục hạn chế của cỡ mẫu cross-section (n=35, tỷ lệ quan sát:tham số 7:1, dưới ngưỡng thực hành 10:1) bằng cách bổ sung panel data (n=172) để có đủ degrees of freedom, đồng thời trung thực thừa nhận các hạn chế ở Phần 5.4.
+
 ### 4.4.1 Thống kê mô tả
 
 **Bảng 3.** *Thống kê mô tả mẫu 35 cổ phiếu HOSE/HNX, 2020–2024*
